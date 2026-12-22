@@ -33,7 +33,7 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
   return (
     <AuthUiProvider>
       <div
-        className="relative min-h-screen overflow-x-clip bg-onyx text-harmattan"
+        className="abos-marketing relative min-h-screen overflow-x-clip bg-onyx text-harmattan"
         style={vars}
       >
         <div className="ambient-layer" aria-hidden="true" />
