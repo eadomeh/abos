@@ -104,18 +104,17 @@ export function ConversationsSection() {
   }
 
   return (
-    <section id="conversations" className="relative scroll-mt-20 overflow-hidden pb-28 pt-24 sm:py-32">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <p className="text-xs uppercase tracking-widest text-signal/80" data-scroll-reveal>In action</p>
-        <h2 className="mt-4 max-w-xl font-display text-title font-semibold tracking-[-0.05em] sm:text-6xl" data-scroll-reveal>
-          One agent. Every open chat.
-        </h2>
-        <p className="mt-6 max-w-2xl text-base leading-7 text-harmattan-muted" data-scroll-reveal>
-          Each name has a face. ABOS stays in the thread, answers from the catalog, and keeps the next
-          action attached to the customer — not to a generic chatbot.
-        </p>
+    <section id="conversations" className="mkt-desk scroll-mt-20" aria-labelledby="conversations-title">
+      <div className="mkt-desk-inner">
+        <header className="mkt-desk-intro">
+          <p className="mkt-desk-eyebrow">Conversations</p>
+          <h2 id="conversations-title">One place for the open threads.</h2>
+          <p>
+            A scripted sample of the conversations workspace. Names, catalog lines and replies are illustrative. Nothing here is live customer traffic, and nothing is sent.
+          </p>
+        </header>
 
-        <div className="mt-10 mb-24 flex h-[min(30.5rem,calc(100svh-16.5rem))] flex-col overflow-hidden rounded-[1.8rem] border border-white/10 bg-charcoal lg:mb-0 lg:grid lg:h-[36rem] lg:grid-cols-[19.5rem_minmax(0,1fr)]" data-scroll-reveal>
+        <div className="mkt-desk-frame">
           <aside
             className={cn(
               "min-h-0 flex-col border-white/8 lg:border-r",
@@ -175,7 +174,7 @@ export function ConversationsSection() {
 
             <div ref={scroller} className="chip-scroll flex min-h-0 flex-1 flex-col justify-end gap-2.5 overflow-y-auto px-3 py-4 sm:px-4">
               <p className="mx-auto rounded-full bg-black/25 px-3 py-1 text-[11px] uppercase tracking-widest text-quiet">
-                ABOS is handling this conversation
+                Illustrative sample · not a live chat
               </p>
               {visible.map((message, index) => (
                 <div

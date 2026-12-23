@@ -27,3 +27,14 @@ Local Playwright on the production preview, after the class rename build:
 | 1440, 1280, 1024, 768, 430, 390, 360 | no | no |
 
 Wholesale button set `aria-pressed` true and showed the restock enquiry. Owner visual acceptance is still outstanding. Lighthouse was not run.
+
+## Owner acceptance, recorded in LP-005
+
+- Status: VISUALLY ACCEPTED BY PRODUCT OWNER.
+- Application commit: `4945645ac9683c9eac8bc7538640ed1c4955249a`
+- Preview URL: `https://abos-2pl1m2wcz-eadomeh.vercel.app`
+- Deployment: `dpl_8vRAhBxcRWaxdEANhZ3SLJbySJmj`
+- Vercel state: READY
+- Owner visual acceptance: confirmed
+
+The historical check note above is unchanged. `git diff --check` was recorded as exit 0 before the class rename, with a re-run planned at commit time. This note does not claim that command was re-verified against the final LP-004 files.
