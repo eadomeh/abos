@@ -25,4 +25,13 @@
 
 ## Closeout
 
-Filled in after the feature commit is pushed.
+- Feature commit: `f8435b612c19d3305aa06069a7bbdae742090e5e`
+- Branch: `feature/landing-page-redesign`
+- `main` still `1139d93dc9cf374166659db1e920047461f2de0e`
+- GitHub deployment `8788903707`, environment Preview, state success, created 2026-12-23T11:08:59Z
+- Preview URL from that deployment status: `https://abos-7ge5xc18l-eadomeh.vercel.app`
+- Vercel inspector linked by the commit status: `https://vercel.com/eadomeh/abos/CZZT1d3NBwVmRYiHCDJTkyz3WeCZ`
+- The preview URL returned HTTP 302 to Vercel SSO from this environment. The page was not opened. READY is taken from the GitHub deployment status (`success` / "Deployment has completed"), not from a visual check.
+- Production `https://abos-tau.vercel.app` was not deployed by this task. A header check still showed `last-modified: Mon, 21 Dec 2026 22:21:34 GMT`.
+
+This closeout commit only records the above. It does not change application code.
