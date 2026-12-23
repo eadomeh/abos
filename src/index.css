@@ -1639,3 +1639,368 @@ html.abos-gsap .hero-intro {
     box-shadow: none;
   }
 }
+
+/* === ABOS MARKETING LP-002 — journey, still scoped to .abos-marketing === */
+.abos-marketing .mkt-journey {
+  color: var(--mkt-ink);
+  background: var(--mkt-paper);
+}
+
+.abos-marketing .mkt-journey-fade {
+  height: 56px;
+  background: linear-gradient(180deg, #04080a 0%, var(--mkt-paper) 100%);
+}
+
+.abos-marketing .mkt-journey-return {
+  height: 72px;
+  background: linear-gradient(180deg, var(--mkt-paper) 0%, #04080a 100%);
+}
+
+.abos-marketing .mkt-journey-inner {
+  margin: 0 auto;
+  max-width: var(--mkt-max);
+  padding: 8px var(--mkt-gutter) 28px;
+}
+
+.abos-marketing .mkt-journey-intro {
+  display: grid;
+  gap: 22px;
+}
+
+.abos-marketing .mkt-journey h2 {
+  margin: 12px 0 0;
+  max-width: 16ch;
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: clamp(2rem, 1.35rem + 2.1vw, 3.35rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  color: var(--mkt-ink);
+}
+
+.abos-marketing .mkt-journey-lede {
+  margin: 16px 0 0;
+  max-width: 40rem;
+  color: var(--mkt-muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.abos-marketing .mkt-journey-request {
+  margin: 0;
+  padding: 16px 16px 14px;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius);
+  background: var(--mkt-surface);
+}
+
+.abos-marketing .mkt-journey-request figcaption,
+.abos-marketing .mkt-journey-request p {
+  margin: 0;
+  color: var(--mkt-muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-journey-request blockquote {
+  margin: 10px 0;
+}
+
+.abos-marketing .mkt-journey-request blockquote p {
+  color: var(--mkt-ink);
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.45rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.3;
+  text-transform: none;
+}
+
+.abos-marketing .mkt-journey-layout {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.abos-marketing .mkt-journey-steps {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.abos-marketing .mkt-journey-steps button,
+.abos-marketing .mkt-journey-move button {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  background: transparent;
+  color: var(--mkt-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.abos-marketing .mkt-journey-steps button > span:first-child {
+  flex: none;
+  width: 1.6rem;
+  color: var(--mkt-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.abos-marketing .mkt-journey-steps strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.abos-marketing .mkt-journey-steps small {
+  display: block;
+  margin-top: 3px;
+  color: var(--mkt-muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.abos-marketing .mkt-journey-steps button.is-selected {
+  border-color: rgb(8 127 91 / 0.45);
+  background: var(--mkt-surface);
+  box-shadow: inset 3px 0 0 var(--mkt-emerald);
+}
+
+.abos-marketing .mkt-journey-steps button.is-selected > span:first-child,
+.abos-marketing .mkt-journey-steps button.is-selected strong {
+  color: var(--mkt-emerald);
+}
+
+.abos-marketing .mkt-journey-steps button:focus-visible,
+.abos-marketing .mkt-journey-move button:focus-visible {
+  outline: 2px solid var(--mkt-emerald);
+  outline-offset: 3px;
+}
+
+.abos-marketing .mkt-journey-panel {
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  border-radius: 22px;
+  background: var(--mkt-surface);
+  box-shadow: 0 24px 50px -36px rgb(16 24 22 / 0.45);
+}
+
+.abos-marketing .mkt-journey-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--mkt-border);
+  padding: 12px 14px;
+}
+
+.abos-marketing .mkt-journey-bar p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.abos-marketing .mkt-journey-bar p:last-child {
+  color: var(--mkt-muted);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-journey-panel-body {
+  display: grid;
+}
+
+.abos-marketing .mkt-journey-thread,
+.abos-marketing .mkt-journey-detail {
+  padding: 16px;
+}
+
+.abos-marketing .mkt-journey-thread {
+  background: #fbfaf6;
+}
+
+.abos-marketing .mkt-journey-thread header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.abos-marketing .mkt-journey-thread header span,
+.abos-marketing .mkt-journey-quiet {
+  color: var(--mkt-muted);
+}
+
+.abos-marketing .mkt-journey-thread > p:not(.mkt-kicker) {
+  margin: 10px 0 0;
+  color: var(--mkt-ink);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-journey-quiet {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.abos-marketing .mkt-journey-detail h3 {
+  margin: 0;
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: clamp(1.35rem, 1.2rem + 0.5vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.abos-marketing .mkt-journey-detail-body > p:not(.mkt-journey-status) {
+  margin: 10px 0 0;
+  color: var(--mkt-muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.abos-marketing .mkt-journey-detail dl {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+}
+
+.abos-marketing .mkt-journey-detail dt {
+  color: var(--mkt-violet);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-journey-detail dd {
+  margin: 3px 0 0;
+  color: var(--mkt-ink);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.abos-marketing .mkt-journey-status {
+  display: grid;
+  gap: 4px;
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  background: #fbfaf6;
+  color: var(--mkt-ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.abos-marketing .mkt-journey-status span {
+  color: var(--mkt-violet);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-journey-move {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.abos-marketing .mkt-journey-move button {
+  flex-direction: column;
+  gap: 2px;
+  background: var(--mkt-surface);
+}
+
+.abos-marketing .mkt-journey-move span {
+  color: var(--mkt-muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-journey-move strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.abos-marketing .mkt-journey-move button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@media (max-width: 399px) {
+  .abos-marketing .mkt-journey-move {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 720px) {
+  .abos-marketing .mkt-journey-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .abos-marketing .mkt-journey-panel-body {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  }
+
+  .abos-marketing .mkt-journey-thread {
+    border-right: 1px solid var(--mkt-border);
+  }
+}
+
+@media (min-width: 1024px) {
+  .abos-marketing .mkt-journey-inner {
+    padding-top: 12px;
+    padding-bottom: 36px;
+  }
+
+  .abos-marketing .mkt-journey-intro {
+    grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+    align-items: end;
+    gap: 40px;
+  }
+
+  .abos-marketing .mkt-journey-layout {
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+    margin-top: 36px;
+  }
+
+  .abos-marketing .mkt-journey-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .abos-marketing .mkt-journey-detail-body {
+    animation: mkt-journey-in 240ms ease;
+  }
+}
+
+@keyframes mkt-journey-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

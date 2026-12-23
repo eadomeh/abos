@@ -5,7 +5,7 @@ export function HeroSection() {
   const { openAuth } = useAuthUi();
 
   return (
-    <section id="main" className="mkt-hero">
+    <section id="hero" className="mkt-hero">
       <div className="mkt-hero-grid">
         <div className="mkt-copy">
           <p className="mkt-eyebrow">Business operations, connected</p>

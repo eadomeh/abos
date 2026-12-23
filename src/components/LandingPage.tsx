@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { AskAbos } from "@/components/landing/ask-abos";
 import { AuthUiProvider } from "@/components/landing/auth-modal";
+import { BusinessJourneySection } from "@/components/landing/business-journey-section";
 import { CinematicShowcase } from "@/components/landing/cinematic-showcase";
 import { ConversationsSection } from "@/components/landing/conversations-section";
 import { CtaSection } from "@/components/landing/cta-section";
@@ -43,6 +44,7 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
           <main id="main">
             <HeroSection />
             <CinematicShowcase />
+            <BusinessJourneySection />
             <WhatsappSection />
             <FeaturesSection />
             <NetworkSection />
