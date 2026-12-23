@@ -20,7 +20,12 @@
 ## Not done
 
 - No browser in this environment. No screenshots at 1440, 1280, 1024, 768, 430, 390, or 360. No keyboard pass in a real browser. No Lighthouse.
-- Visual acceptance is outstanding.
+- Status: VISUALLY ACCEPTED BY PRODUCT OWNER. The owner confirmed the preview looks good.
+- Application commit: `f8435b612c19d3305aa06069a7bbdae742090e5e`.
+- Checkpoint HEAD: `a69f35909868ffad61e651ac7749cf6408020214`.
+- Preview: https://abos-7ge5xc18l-eadomeh.vercel.app
+- Deployment: `dpl_CZZT1d3NBwVmRYiHCDJTkyz3WeCZ`. State: READY.
+- Viewport, keyboard, and Lighthouse coverage was not re-run for this acceptance note.
 - Preview deployment is recorded after push, in the closeout below if this file is updated.
 
 ## Closeout

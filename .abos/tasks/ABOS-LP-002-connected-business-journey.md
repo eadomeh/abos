@@ -1,6 +1,6 @@
 # ABOS-LP-002 — Connected business journey
 
-**Status:** IMPLEMENTED, not visually accepted
+**Status:** VISUALLY ACCEPTED BY PRODUCT OWNER
 
 - Branch: `feature/landing-page-redesign`
 - Start: `046080028e86f1a4a76cb795e91f0f0c0445ba4a`
@@ -30,3 +30,16 @@ Statuses stay unconfirmed:
 ## Not in this task
 
 Workspace, auth, Supabase, production, shared button styles, and the existing showcase and WhatsApp implementations.
+
+
+## Owner visual acceptance
+
+The product owner confirmed that the preview looks good.
+
+- Application commit: `f8435b612c19d3305aa06069a7bbdae742090e5e`
+- Branch HEAD at this checkpoint: `a69f35909868ffad61e651ac7749cf6408020214`
+- Preview: https://abos-7ge5xc18l-eadomeh.vercel.app
+- Deployment: `dpl_CZZT1d3NBwVmRYiHCDJTkyz3WeCZ`
+- Vercel state: READY
+
+This record does not claim that every viewport, keyboard path, Lighthouse metric, or automated browser test passed.

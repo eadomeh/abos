@@ -1,72 +1,142 @@
-import { BarChart3, BrainCircuit, MessageCircle, Workflow } from "lucide-react";
+import { BrainCircuit, MessageCircle, ShoppingBag } from "lucide-react";
 
-const PILLARS = [
-  {
-    number: "01",
-    eyebrow: "CHANNELS",
-    title: "WhatsApp is a channel. It is never a second brain.",
-    body: "Website, WhatsApp, Instagram, Messenger, email and API all enter one operating layer. Context stays with the business, not the chat app.",
-    icon: MessageCircle,
-  },
-  {
-    number: "02",
-    eyebrow: "BUSINESS BRAIN",
-    title: "Understand. Remember. Check real data. Then act.",
-    body: "ABOS reasons from catalog, customers, orders and history. It is designed not to invent a price or pretend an action succeeded.",
-    icon: BrainCircuit,
-  },
-  {
-    number: "03",
-    eyebrow: "WORKFLOWS",
-    title: "Tools and workflows execute the work.",
-    body: "Approved actions — hold stock, create a lead, follow up — run through the same Agent Core that answered the customer.",
-    icon: Workflow,
-  },
-  {
-    number: "04",
-    eyebrow: "HUMAN CONTROL",
-    title: "People supervise. The system keeps an audit trail.",
-    body: "Analytics give visibility. Sensitive actions stay confirmable. The workspace remains the source of truth for the business.",
-    icon: BarChart3,
-  },
+const MODULES = [
+  "Conversations",
+  "Customers",
+  "Leads",
+  "Products",
+  "Orders",
+  "Payments",
+  "AI Agent",
+  "Tasks",
+  "Analytics",
 ] as const;
 
 export function FeaturesSection() {
   return (
-    <section id="platform" className="scroll-mt-20 border-y border-white/[0.06] bg-[#071014]/70 py-8 sm:py-32">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="max-w-3xl" data-scroll-reveal>
-          <p className="text-xs uppercase tracking-widest text-signal/80">The platform</p>
-          <h2 className="mt-2 font-display text-title font-semibold tracking-[-0.05em] sm:mt-4 sm:text-6xl">
-            One operating layer.
-            <span className="block text-quiet">Every channel. One brain.</span>
-          </h2>
-          <p className="mt-3 max-w-2xl text-sm leading-5 text-harmattan-muted sm:mt-6 sm:text-base sm:leading-7">
-            Channels are inputs and outputs. AI is the reasoning engine. Business data is context. Memory is
-            continuity. Tools are capabilities. Workflows are execution. Humans are supervisors. ABOS is the
-            operating layer.
+    <section id="platform" className="mkt-platform scroll-mt-20" aria-labelledby="platform-title">
+      <div className="mkt-platform-fade-in" aria-hidden="true" />
+      <div className="mkt-platform-inner">
+        <header className="mkt-platform-intro">
+          <p className="mkt-platform-eyebrow">The ABOS platform</p>
+          <h2 id="platform-title">The business has many moving parts. ABOS brings them together.</h2>
+          <p>
+            Customer conversations, business records, commerce operations and intelligent workflows should not live in
+            disconnected systems. ABOS brings the important work into one connected operating environment.
           </p>
+        </header>
+
+        <div className="mkt-platform-layers">
+          <article className="mkt-layer mkt-layer-lead">
+            <div className="mkt-layer-copy">
+              <p className="mkt-layer-kicker">
+                <MessageCircle aria-hidden="true" />
+                Customer relationships
+              </p>
+              <h3>Every conversation has a customer behind it. Keep the context together.</h3>
+              <p>
+                Conversations, customer records and leads sit in one workspace. A person can be viewed with related
+                orders, open tasks and the thread that started the work.
+              </p>
+              <ul>
+                <li>Conversations</li>
+                <li>Customers</li>
+                <li>Leads</li>
+              </ul>
+            </div>
+            <div className="mkt-preview" aria-hidden="true">
+              <p className="mkt-preview-label">Illustrative product preview</p>
+              <div className="mkt-preview-split">
+                <div>
+                  <p className="mkt-preview-meta">Conversation</p>
+                  <p className="mkt-preview-line">Can you still help me with this order?</p>
+                  <p className="mkt-preview-quiet">Context stays with the customer record.</p>
+                </div>
+                <div>
+                  <p className="mkt-preview-meta">Customer</p>
+                  <p className="mkt-preview-name">Sample customer</p>
+                  <p className="mkt-preview-chip">Open lead</p>
+                  <p className="mkt-preview-chip">Related order · not confirmed</p>
+                  <p className="mkt-preview-chip">Follow-up still open</p>
+                </div>
+              </div>
+              <p className="mkt-preview-note">Sample layout. Not a live customer, identity match, or history.</p>
+            </div>
+          </article>
+
+          <article className="mkt-layer">
+            <div className="mkt-layer-copy">
+              <p className="mkt-layer-kicker">
+                <ShoppingBag aria-hidden="true" />
+                Commerce operations
+              </p>
+              <h3>From product information to order oversight. Keep commerce accountable.</h3>
+              <p>
+                Catalogue, orders and payment review stay in the same operating layer. A transfer claim is not treated
+                as paid until a person verifies it.
+              </p>
+              <ul>
+                <li>Products</li>
+                <li>Orders</li>
+                <li>Payment review</li>
+              </ul>
+            </div>
+            <div className="mkt-preview" aria-hidden="true">
+              <p className="mkt-preview-label">Illustrative product preview</p>
+              <p className="mkt-preview-meta">Catalogue</p>
+              <p className="mkt-preview-name">Sample product · Black variant</p>
+              <p className="mkt-status">Availability check required</p>
+              <p className="mkt-status">Draft order · Awaiting confirmation</p>
+              <p className="mkt-status mkt-status-hold">Transfer claim pending verification</p>
+              <p className="mkt-status mkt-status-hold">Human review required</p>
+              <p className="mkt-preview-note">No price, stock count, or settled payment is shown.</p>
+            </div>
+          </article>
+
+          <article className="mkt-layer">
+            <div className="mkt-layer-copy">
+              <p className="mkt-layer-kicker">
+                <BrainCircuit aria-hidden="true" />
+                Intelligence and execution
+              </p>
+              <h3>Understand what needs attention. Organise the work. Keep people in control.</h3>
+              <p>
+                The AI Agent workspace, task queue and reporting sit beside the records. People still decide what is
+                confirmed.
+              </p>
+              <ul>
+                <li>AI Agent</li>
+                <li>Tasks</li>
+                <li>Analytics</li>
+              </ul>
+            </div>
+            <div className="mkt-preview" aria-hidden="true">
+              <p className="mkt-preview-label">Illustrative product preview</p>
+              <p className="mkt-preview-meta">AI Agent · sample prompt</p>
+              <p className="mkt-preview-line">What needs attention today?</p>
+              <p className="mkt-preview-quiet">Illustrative reply. Not connected to your business.</p>
+              <p className="mkt-status">Task · Review an open transfer claim</p>
+              <p className="mkt-status">Task · Follow up an open lead</p>
+              <p className="mkt-preview-quiet">Reporting shows attention, not a measured result.</p>
+            </div>
+          </article>
         </div>
 
-        <div className="mt-5 grid gap-px overflow-hidden rounded-[1.4rem] border border-white/10 bg-white/10 sm:mt-14 sm:rounded-[2rem] lg:grid-cols-2" data-scroll-reveal>
-          {PILLARS.map(({ number, eyebrow, title, body, icon: Icon }) => (
-            <article key={eyebrow} className="bg-charcoal p-4 sm:p-9" data-scroll-reveal-item={number}>
-              <div className="flex items-start justify-between gap-3 sm:gap-6">
-                <div className="grid size-9 place-items-center rounded-xl border border-signal/10 bg-signal/[0.04] sm:size-11 sm:rounded-2xl">
-                  <Icon className="size-4 text-signal sm:size-5" />
-                </div>
-                <span className="text-[10px] tracking-widest text-quiet sm:text-xs">
-                  {number} · {eyebrow}
-                </span>
-              </div>
-              <h3 className="mt-3 max-w-xl font-display text-lg font-semibold tracking-[-0.035em] sm:mt-14 sm:text-3xl">
-                {title}
-              </h3>
-              <p className="mt-1.5 max-w-xl text-sm leading-5 text-harmattan-muted sm:mt-4 sm:leading-7">{body}</p>
-            </article>
-          ))}
+        <div className="mkt-modules">
+          <p>Modules in the workspace</p>
+          <ul>
+            {MODULES.map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ul>
         </div>
+
+        <footer className="mkt-platform-close">
+          <p>One business. One connected operating layer.</p>
+          <a href="#journey">See the connected business journey</a>
+        </footer>
       </div>
+      <div className="mkt-platform-fade-out" aria-hidden="true" />
     </section>
   );
 }
