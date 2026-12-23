@@ -1,10 +1,13 @@
 # ABOS-LP-003 — Product platform showcase
 
-**Status:** OPEN for owner visual acceptance
+**Status:** VISUALLY ACCEPTED BY PRODUCT OWNER
 
 - Branch: `feature/landing-page-redesign`
-- Start: `a69f35909868ffad61e651ac7749cf6408020214`
-- Production `main` must stay `1139d93dc9cf374166659db1e920047461f2de0e`
+- Application commit: `fac0a2780214f900fd88bbdb86fb525e32222598`
+- Production `main` stays `1139d93dc9cf374166659db1e920047461f2de0e`
+- Preview: https://abos-53jy9ae4c-eadomeh.vercel.app
+- Deployment: `dpl_3PjieVkp5GX6RyuSrx8qTD6FwWrQ`
+- Vercel state: READY
 
 ## What this is
 

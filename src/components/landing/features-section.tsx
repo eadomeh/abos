@@ -6,7 +6,7 @@ const MODULES = [
   "Leads",
   "Products",
   "Orders",
-  "Payments",
+  "Payment review · inside Orders",
   "AI Agent",
   "Tasks",
   "Analytics",

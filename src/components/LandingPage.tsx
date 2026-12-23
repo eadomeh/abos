@@ -7,8 +7,7 @@ import { ConversationsSection } from "@/components/landing/conversations-section
 import { CtaSection } from "@/components/landing/cta-section";
 import { FeaturesSection } from "@/components/landing/features-section";
 import { HeroSection } from "@/components/landing/hero-section";
-import { NetworkSection } from "@/components/landing/network-section";
-import { ProblemSection } from "@/components/landing/problem-section";
+import { BusinessContextSection } from "@/components/landing/business-context-section";
 import { SiteFooter } from "@/components/landing/site-footer";
 import { SiteNav } from "@/components/landing/site-nav";
 import { ThinkSection } from "@/components/landing/think-section";
@@ -47,10 +46,9 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
             <BusinessJourneySection />
             <WhatsappSection />
             <FeaturesSection />
-            <NetworkSection />
+            <BusinessContextSection />
             <ConversationsSection />
             <ThinkSection />
-            <ProblemSection />
             <VisionSection />
             <CtaSection />
           </main>

@@ -38,6 +38,13 @@ Content max width 1180px. Gutter 20px. Buttons are 40px pill controls. Cards use
 - `mkt-journey` is the connected business journey. It sits on paper between the dark showcase and the dark WhatsApp section, with short fades back to the page ground (`#04080a`).
 - Stage choice is a button group with `aria-pressed`. Previous and Next move through the same six stages and disable at the ends.
 - Pending work uses a neutral status plate and violet metadata. Emerald marks the selected stage only. It is not a success state.
+
+## Components in LP-004
+
+- `mkt-biz` is the African business-context section. It uses paper between the dark platform section and the next dark section.
+- Three scenario buttons use `aria-pressed`. The selected scenario is also readable without interaction because the first scenario is the default.
+- Status chips are unconfirmed states. Emerald is selection and module labels, not success.
+
 - The customer request stays visible beside the active stage. Availability, the order, the transfer, and delivery stay unconfirmed.
 
 ## Motion

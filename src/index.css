@@ -2261,3 +2261,270 @@ html.abos-gsap .hero-intro {
     padding: 14px;
   }
 }
+
+.abos-marketing .mkt-biz {
+  --mkt-paper: #f5f3ec;
+  --mkt-surface: #ffffff;
+  --mkt-ink: #101816;
+  --mkt-muted: #64736d;
+  --mkt-line: #e2e7e0;
+  --mkt-emerald: #087f5b;
+  --mkt-emerald-soft: #e6f4ed;
+  --mkt-violet: #8b7ceb;
+  position: relative;
+  color: var(--mkt-ink);
+  background: var(--mkt-paper);
+  font-family: "General Sans", sans-serif;
+}
+
+.abos-marketing .mkt-biz-fade-in,
+.abos-marketing .mkt-biz-fade-out {
+  height: 72px;
+}
+
+.abos-marketing .mkt-biz-fade-in {
+  background: linear-gradient(180deg, #04080a, var(--mkt-paper));
+}
+
+.abos-marketing .mkt-biz-fade-out {
+  background: linear-gradient(180deg, var(--mkt-paper), #04080a);
+}
+
+.abos-marketing .mkt-biz-inner {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding-bottom: 12px;
+}
+
+.abos-marketing .mkt-biz-eyebrow {
+  margin: 0;
+  color: var(--mkt-emerald);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-biz-intro h2,
+.abos-marketing .mkt-shared h3,
+.abos-marketing .mkt-sequence h3 {
+  margin: 10px 0 0;
+  font-family: "Clash Display", sans-serif;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.abos-marketing .mkt-biz-intro h2 {
+  max-width: 16ch;
+  font-size: clamp(34px, 5vw, 64px);
+}
+
+.abos-marketing .mkt-biz-intro > p,
+.abos-marketing .mkt-shared p {
+  max-width: 62ch;
+  color: var(--mkt-muted);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.abos-marketing .mkt-biz-layout {
+  display: grid;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.abos-marketing .mkt-biz-choices {
+  display: grid;
+  gap: 8px;
+}
+
+.abos-marketing .mkt-biz-choices button {
+  display: grid;
+  gap: 4px;
+  min-height: 64px;
+  padding: 14px 16px;
+  text-align: left;
+  color: var(--mkt-ink);
+  background: transparent;
+  border: 1px solid var(--mkt-line);
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.abos-marketing .mkt-biz-choices button span {
+  font-family: "Clash Display", sans-serif;
+  font-size: 18px;
+}
+
+.abos-marketing .mkt-biz-choices button small {
+  color: var(--mkt-muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.abos-marketing .mkt-biz-choices button[aria-pressed="true"] {
+  background: var(--mkt-surface);
+  border-color: var(--mkt-emerald);
+  box-shadow: inset 3px 0 0 var(--mkt-emerald);
+}
+
+.abos-marketing .mkt-biz-choices button:focus-visible {
+  outline: 2px solid var(--mkt-emerald);
+  outline-offset: 3px;
+}
+
+.abos-marketing .mkt-scenario {
+  padding: 18px;
+  background: var(--mkt-surface);
+  border: 1px solid var(--mkt-line);
+  border-radius: 22px;
+}
+
+.abos-marketing .mkt-scenario-kicker {
+  margin: 0;
+  color: var(--mkt-violet);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-scenario blockquote {
+  margin: 12px 0 0;
+}
+
+.abos-marketing .mkt-scenario blockquote p {
+  margin: 0;
+  font-family: "Clash Display", sans-serif;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.abos-marketing .mkt-scenario-place,
+.abos-marketing .mkt-scenario-note,
+.abos-marketing .mkt-scenario-disclaimer {
+  color: var(--mkt-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-scenario-disclaimer {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  color: var(--mkt-ink);
+  background: var(--mkt-emerald-soft);
+  border-radius: 999px;
+}
+
+.abos-marketing .mkt-sequence {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.abos-marketing .mkt-sequence li {
+  padding: 12px 0 0;
+  border-top: 1px solid var(--mkt-line);
+}
+
+.abos-marketing .mkt-sequence-module {
+  margin: 0;
+  color: var(--mkt-emerald);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-sequence h3 {
+  font-size: 18px;
+}
+
+.abos-marketing .mkt-sequence li > p:not(.mkt-sequence-module):not(.mkt-sequence-status) {
+  margin: 4px 0 0;
+  color: var(--mkt-muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-sequence-status {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 4px 8px;
+  color: var(--mkt-ink);
+  background: var(--mkt-paper);
+  border: 1px solid var(--mkt-line);
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.abos-marketing .mkt-shared {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 20px;
+  color: #f5f3ec;
+  background: #071310;
+  border-radius: 22px;
+}
+
+.abos-marketing .mkt-shared h3 {
+  max-width: 18ch;
+  font-size: clamp(26px, 3vw, 36px);
+}
+
+.abos-marketing .mkt-shared p,
+.abos-marketing .mkt-shared .mkt-biz-eyebrow {
+  color: #c9d4ce;
+}
+
+.abos-marketing .mkt-shared ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.abos-marketing .mkt-shared li {
+  padding: 8px 12px;
+  color: #f5f3ec;
+  background: #0c211a;
+  border: 1px solid rgb(255 255 255 / 0.08);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+@media (min-width: 900px) {
+  .abos-marketing .mkt-biz-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .abos-marketing .mkt-biz-choices {
+    position: sticky;
+    top: 88px;
+  }
+
+  .abos-marketing .mkt-shared {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: end;
+  }
+}
+
+@media (max-width: 420px) {
+  .abos-marketing .mkt-biz-inner {
+    width: min(1180px, calc(100% - 28px));
+  }
+
+  .abos-marketing .mkt-biz-fade-in,
+  .abos-marketing .mkt-biz-fade-out {
+    height: 48px;
+  }
+}
