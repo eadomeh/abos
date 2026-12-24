@@ -294,6 +294,12 @@ export function ProductFilmSection() {
                     <li key={label} className={scene.nav === "Workspace" || label === scene.nav ? "is-active" : undefined}>{label}</li>
                   ))}
                 </ol>
+                <aside className="mkt-film-thread" aria-hidden="true">
+                  <p className="mkt-kicker">Sample thread</p>
+                  <p className="mkt-film-who">Amaka O. · WhatsApp</p>
+                  <p className="mkt-film-bubble">{REQUEST}</p>
+                  <p className="mkt-film-thread-note">Held on the thread. No reply is sent.</p>
+                </aside>
                 <div className="mkt-film-main">
                   <p className="mkt-film-live" aria-live="polite">
                     Scene {scene.index} of 7. {scene.module}. {scene.status}

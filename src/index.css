@@ -2972,6 +2972,39 @@ html.abos-gsap .hero-intro {
   background: #fbfaf6;
 }
 
+.abos-marketing .mkt-film-thread {
+  display: none;
+  margin: 0;
+  padding: 16px 14px;
+  border-right: 1px solid var(--mkt-border);
+  background:
+    linear-gradient(180deg, rgb(8 127 91 / 0.08), transparent 42%),
+    #fbfaf6;
+}
+
+.abos-marketing .mkt-film-who {
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.abos-marketing .mkt-film-bubble {
+  margin: 12px 0 0;
+  padding: 12px;
+  border-radius: 14px 14px 14px 4px;
+  background: var(--mkt-surface);
+  border: 1px solid var(--mkt-border);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-film-thread-note {
+  margin: 10px 0 0;
+  color: var(--mkt-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
 .abos-marketing .mkt-film-rail li {
   padding: 8px 10px;
   border-radius: 8px;
@@ -3142,11 +3175,12 @@ html.abos-gsap .hero-intro {
   }
 
   .abos-marketing .mkt-film-screen {
-    grid-template-columns: 148px minmax(0, 1fr);
+    grid-template-columns: 148px minmax(180px, 0.72fr) minmax(0, 1.15fr);
     min-height: 0;
   }
 
-  .abos-marketing .mkt-film-rail {
+  .abos-marketing .mkt-film-rail,
+  .abos-marketing .mkt-film-thread {
     display: block;
   }
 

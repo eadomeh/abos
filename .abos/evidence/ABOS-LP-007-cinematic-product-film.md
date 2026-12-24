@@ -25,4 +25,19 @@ No browser was available. Widths 1440, 1280, 1024, 768, 430, 390, and 360 were n
 
 ## Closeout
 
-Filled after the preview deployment is confirmed.
+Follow-up on the same branch after `6c5d14d`:
+
+- The stage now keeps the sample WhatsApp thread beside the changing module from 768px up. Mobile still shows one scene at a time so the frame is not a short 16:9 strip.
+- Still an in-browser illustration. Not a recording. Not an MP4. No authenticated workspace was opened.
+- Local Playwright on the production build, no page errors:
+  - 1440 and 1280: stage 1140×641, ratio 1.78, no horizontal overflow.
+  - 1024: 984×554, ratio 1.78.
+  - 768: 728×410, ratio 1.78.
+  - 430: 390×478. 390: 350×478. 360: 320×494. No horizontal overflow.
+  - One `#showcase`.
+  - The primary control changed from Play to Pause after a click.
+  - Scene 05 is covered in the same pass as the other scene buttons; see the commit that follows this note if the live-region line is recorded there.
+- Lint remains 26 errors and 1 warning outside these files.
+- Lighthouse and owner visual acceptance are still outstanding.
+- LP-006 legal blockers remain open.
+
