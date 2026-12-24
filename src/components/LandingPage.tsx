@@ -11,6 +11,8 @@ import { BusinessContextSection } from "@/components/landing/business-context-se
 import { SiteFooter } from "@/components/landing/site-footer";
 import { SiteNav } from "@/components/landing/site-nav";
 import { ThinkSection } from "@/components/landing/think-section";
+import { FaqSection } from "@/components/landing/faq-section";
+import { TrustSection } from "@/components/landing/trust-section";
 import { VisionSection } from "@/components/landing/vision-section";
 import { WhatsappSection } from "@/components/landing/whatsapp-section";
 import { useScrollDepth, useScrollReveal } from "@/lib/hooks";
@@ -58,6 +60,8 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
             <BusinessContextSection />
             <ConversationsSection />
             <ThinkSection />
+            <TrustSection />
+            <FaqSection />
             <VisionSection />
             <CtaSection />
           </main>

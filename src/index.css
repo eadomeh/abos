@@ -2658,3 +2658,214 @@ html.abos-gsap .hero-intro {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+.abos-marketing .mkt-trust,
+.abos-marketing .mkt-faq,
+.abos-marketing .mkt-cta,
+.abos-marketing .mkt-footer {
+  color: var(--mkt-ink);
+  background: var(--mkt-paper);
+}
+
+.abos-marketing .mkt-trust-inner,
+.abos-marketing .mkt-faq-inner,
+.abos-marketing .mkt-cta-inner,
+.abos-marketing .mkt-footer-inner {
+  width: min(var(--mkt-max), calc(100% - var(--mkt-gutter) * 2));
+  margin: 0 auto;
+}
+
+.abos-marketing .mkt-trust-inner {
+  padding: 28px 0 12px;
+}
+
+.abos-marketing .mkt-trust-eyebrow {
+  margin: 0;
+  color: var(--mkt-emerald);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-trust h2,
+.abos-marketing .mkt-faq h2,
+.abos-marketing .mkt-cta h2,
+.abos-marketing .mkt-proof h3 {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.abos-marketing .mkt-trust h2,
+.abos-marketing .mkt-faq h2,
+.abos-marketing .mkt-cta h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  max-width: 18ch;
+}
+
+.abos-marketing .mkt-trust header > p,
+.abos-marketing .mkt-proof > div > p,
+.abos-marketing .mkt-cta p,
+.abos-marketing .mkt-price-note,
+.abos-marketing .mkt-footer p {
+  max-width: 68ch;
+  margin: 14px 0 0;
+  color: var(--mkt-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.abos-marketing .mkt-trust-rule {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 22px;
+  padding: 14px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 16px;
+  background: var(--mkt-surface);
+}
+
+.abos-marketing .mkt-trust-rule svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--mkt-emerald);
+}
+
+.abos-marketing .mkt-trust-rule p {
+  margin: 0;
+  color: var(--mkt-ink);
+  line-height: 1.5;
+}
+
+.abos-marketing .mkt-proof {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.abos-marketing .mkt-proof ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.abos-marketing .mkt-proof li {
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--mkt-night);
+  color: #f5f3ec;
+}
+
+.abos-marketing .mkt-proof strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.abos-marketing .mkt-proof li p {
+  margin: 8px 0 0;
+  color: #d5ddd8;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-proof li span {
+  display: inline-block;
+  margin-top: 10px;
+  border: 1px solid rgb(245 243 236 / 0.18);
+  border-radius: 999px;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.abos-marketing .mkt-faq-inner {
+  padding: 12px 0 8px;
+}
+
+.abos-marketing .mkt-faq-list {
+  margin-top: 18px;
+  border-top: 1px solid var(--mkt-border);
+}
+
+.abos-marketing .mkt-faq-item {
+  border-bottom: 1px solid var(--mkt-border);
+}
+
+.abos-marketing .mkt-faq-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.abos-marketing .mkt-faq-item button {
+  width: 100%;
+  padding: 14px 0;
+  border: 0;
+  background: transparent;
+  color: var(--mkt-ink);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.abos-marketing .mkt-faq-item button:focus-visible {
+  outline: 2px solid var(--mkt-emerald);
+  outline-offset: 2px;
+}
+
+.abos-marketing .mkt-faq-item p {
+  margin: 0 0 14px;
+  color: var(--mkt-muted);
+  line-height: 1.55;
+}
+
+.abos-marketing .mkt-cta-inner {
+  display: grid;
+  gap: 16px;
+  padding: 28px 0 36px;
+}
+
+.abos-marketing .mkt-cta-inner div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.abos-marketing .mkt-footer {
+  border-top: 1px solid var(--mkt-border);
+}
+
+.abos-marketing .mkt-footer-inner {
+  display: grid;
+  gap: 12px;
+  padding: 22px 0 88px;
+}
+
+.abos-marketing .mkt-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.abos-marketing .mkt-footer a {
+  color: var(--mkt-ink);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.abos-marketing .mkt-footer a:focus-visible {
+  outline: 2px solid var(--mkt-emerald);
+  outline-offset: 3px;
+}
+
+@media (min-width: 800px) {
+  .abos-marketing .mkt-proof ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
