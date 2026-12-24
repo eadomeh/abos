@@ -2641,7 +2641,8 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-vision-next:focus-visible,
-.abos-marketing .mkt-desk button:focus-visible {
+.abos-marketing .mkt-desk button:focus-visible,
+.abos-marketing #get-started button:focus-visible {
   outline: 2px solid #087f5b;
   outline-offset: 2px;
 }

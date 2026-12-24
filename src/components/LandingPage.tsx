@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useEffect, type CSSProperties } from "react";
 import { AskAbos } from "@/components/landing/ask-abos";
 import { AuthUiProvider } from "@/components/landing/auth-modal";
 import { BusinessJourneySection } from "@/components/landing/business-journey-section";
@@ -25,6 +25,15 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
   useScrollReveal();
   useScrollDepth();
   useLandingStage();
+
+  useEffect(() => {
+    const id = window.location.hash.replace(/^#/, "");
+    if (!id) return;
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView({ block: "start" });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   const vars = {
     "--color-onyx": "#04080a",

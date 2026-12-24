@@ -30,8 +30,21 @@ export function SiteNav({ onLogin }: { onLogin?: () => void }) {
     return () => document.removeEventListener("keydown", onKey);
   }, [menuOpen]);
 
-  const go = (id: string) => {
+  const pendingScroll = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (menuOpen || !pendingScroll.current) return;
+    const id = pendingScroll.current;
+    pendingScroll.current = null;
     scrollTo(id);
+  }, [menuOpen]);
+
+  const go = (id: string) => {
+    if (!menuOpen) {
+      scrollTo(id);
+      return;
+    }
+    pendingScroll.current = id;
     setMenuOpen(false);
   };
 
