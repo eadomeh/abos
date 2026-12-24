@@ -1647,8 +1647,7 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-journey-fade {
-  height: 56px;
-  background: linear-gradient(180deg, #04080a 0%, var(--mkt-paper) 100%);
+  height: 0;
 }
 
 .abos-marketing .mkt-journey-return {
@@ -2867,5 +2866,312 @@ html.abos-gsap .hero-intro {
 @media (min-width: 800px) {
   .abos-marketing .mkt-proof ul {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* === ABOS MARKETING LP-007 — product film, scoped to .abos-marketing === */
+.abos-marketing .mkt-film {
+  scroll-margin-top: 84px;
+  color: var(--mkt-ink);
+  background: var(--mkt-paper);
+}
+
+.abos-marketing .mkt-film-fade {
+  height: 64px;
+  background: linear-gradient(180deg, #04080a 0%, var(--mkt-paper) 100%);
+}
+
+.abos-marketing .mkt-film-inner {
+  margin: 0 auto;
+  max-width: var(--mkt-max);
+  padding: 8px var(--mkt-gutter) 36px;
+}
+
+.abos-marketing .mkt-film h2 {
+  margin: 12px 0 0;
+  max-width: 16ch;
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: clamp(2rem, 1.35rem + 2.1vw, 3.35rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  color: var(--mkt-ink);
+}
+
+.abos-marketing .mkt-film-lede {
+  margin: 14px 0 0;
+  max-width: 40rem;
+  color: var(--mkt-muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.abos-marketing .mkt-film-stage {
+  display: flex;
+  flex-direction: column;
+  margin-top: 22px;
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  border-radius: 22px;
+  background: var(--mkt-surface);
+  box-shadow: 0 24px 50px -36px rgb(16 24 22 / 0.45);
+}
+
+.abos-marketing .mkt-film-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--mkt-border);
+}
+
+.abos-marketing .mkt-film-bar p {
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.abos-marketing .mkt-film-bar p:last-child {
+  color: var(--mkt-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-film-progress {
+  height: 2px;
+  background: var(--mkt-border);
+}
+
+.abos-marketing .mkt-film-progress span {
+  display: block;
+  height: 100%;
+  background: var(--mkt-emerald);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.abos-marketing .mkt-film-screen {
+  display: grid;
+  flex: 1 1 auto;
+  min-height: 430px;
+}
+
+.abos-marketing .mkt-film-rail {
+  display: none;
+  margin: 0;
+  padding: 12px 8px;
+  list-style: none;
+  border-right: 1px solid var(--mkt-border);
+  background: #fbfaf6;
+}
+
+.abos-marketing .mkt-film-rail li {
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: var(--mkt-muted);
+  font-size: 13px;
+}
+
+.abos-marketing .mkt-film-rail li.is-active {
+  background: var(--mkt-emerald-soft);
+  color: var(--mkt-emerald);
+  font-weight: 600;
+}
+
+.abos-marketing .mkt-film-main {
+  position: relative;
+  min-width: 0;
+  min-height: 390px;
+}
+
+.abos-marketing .mkt-film-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.abos-marketing .mkt-film-main article {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  padding: 16px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.abos-marketing .mkt-film-main article.is-first {
+  opacity: 1;
+  visibility: visible;
+}
+
+.abos-marketing .mkt-film-main h3 {
+  margin: 0;
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.abos-marketing .mkt-film-copy {
+  margin: 8px 0 0;
+  color: var(--mkt-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.abos-marketing .mkt-film-main dl,
+.abos-marketing .mkt-film-chapters dl {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.abos-marketing .mkt-film-main dt {
+  color: var(--mkt-violet);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-film-main dd {
+  margin: 2px 0 0;
+  color: var(--mkt-ink);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.abos-marketing .mkt-film-status {
+  display: grid;
+  gap: 3px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 12px;
+  background: #fbfaf6;
+  color: var(--mkt-ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.abos-marketing .mkt-film-status span {
+  color: var(--mkt-violet);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-film-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.abos-marketing .mkt-film-jumps {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  width: 100%;
+}
+
+.abos-marketing .mkt-film-jumps button {
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--mkt-ink);
+  cursor: pointer;
+}
+
+.abos-marketing .mkt-film-jumps button span:last-child {
+  display: none;
+}
+
+.abos-marketing .mkt-film-jumps button[aria-pressed="true"] {
+  border-color: rgb(8 127 91 / 0.45);
+  background: var(--mkt-emerald-soft);
+  color: var(--mkt-emerald);
+  font-weight: 600;
+}
+
+.abos-marketing .mkt-film-controls .mkt-btn:focus-visible,
+.abos-marketing .mkt-film-jumps button:focus-visible {
+  outline: 2px solid var(--mkt-emerald);
+  outline-offset: 3px;
+}
+
+.abos-marketing .mkt-film-chapters {
+  display: grid;
+  gap: 10px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.abos-marketing .mkt-film-chapters li {
+  padding: 14px;
+  border: 1px solid var(--mkt-border);
+  border-radius: 16px;
+  background: var(--mkt-surface);
+}
+
+.abos-marketing .mkt-film-chapters h3 {
+  margin: 0;
+  font-family: "Clash Display", "Avenir Next", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 768px) {
+  .abos-marketing .mkt-film-stage {
+    aspect-ratio: 16 / 9;
+  }
+
+  .abos-marketing .mkt-film-screen {
+    grid-template-columns: 148px minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .abos-marketing .mkt-film-rail {
+    display: block;
+  }
+
+  .abos-marketing .mkt-film-main {
+    min-height: 0;
+    height: 100%;
+  }
+
+  .abos-marketing .mkt-film-jumps {
+    width: auto;
+    flex: 1;
+  }
+
+  .abos-marketing .mkt-film-jumps button span:last-child {
+    display: block;
+    margin-top: 2px;
+    color: var(--mkt-muted);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .abos-marketing .mkt-film-screen {
+    grid-template-columns: 168px minmax(0, 1fr);
   }
 }

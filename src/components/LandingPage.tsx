@@ -2,7 +2,7 @@ import { useEffect, type CSSProperties } from "react";
 import { AskAbos } from "@/components/landing/ask-abos";
 import { AuthUiProvider } from "@/components/landing/auth-modal";
 import { BusinessJourneySection } from "@/components/landing/business-journey-section";
-import { CinematicShowcase } from "@/components/landing/cinematic-showcase";
+import { ProductFilmSection } from "@/components/landing/product-film-section";
 import { ConversationsSection } from "@/components/landing/conversations-section";
 import { CtaSection } from "@/components/landing/cta-section";
 import { FeaturesSection } from "@/components/landing/features-section";
@@ -53,7 +53,7 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
 
           <main id="main">
             <HeroSection />
-            <CinematicShowcase />
+            <ProductFilmSection />
             <BusinessJourneySection />
             <WhatsappSection />
             <FeaturesSection />
