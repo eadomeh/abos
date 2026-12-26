@@ -9,9 +9,6 @@ export function WhatsappSection() {
         <h2 id="whatsapp-demo-title" className="mt-3 font-display text-title font-semibold text-harmattan">
           The chats the business already runs.
         </h2>
-        <p className="mt-4 text-lede text-harmattan-muted">
-          An illustrative WhatsApp conversation. Messages, catalog lines, stock, prices and delivery notes are scripted samples, not live business data.
-        </p>
       </div>
       <div className="hero-stage">
         <WhatsappThread />

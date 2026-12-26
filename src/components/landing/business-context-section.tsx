@@ -104,9 +104,7 @@ export function BusinessContextSection() {
               <p>“{active.enquiry}”</p>
             </blockquote>
             <p className="mkt-scenario-place">{active.place}</p>
-            <p className="mkt-scenario-disclaimer">
-              Illustrative scenario · Not a customer location or geographic coverage claim
-            </p>
+            <p className="mkt-scenario-disclaimer">Sample data</p>
             <ol className="mkt-sequence">
               {active.steps.map((step) => (
                 <li key={`${active.id}-${step.title}`}>
@@ -126,8 +124,7 @@ export function BusinessContextSection() {
             <p className="mkt-biz-eyebrow">The same operating layer</p>
             <h3>The industry changes the question. The system stays the same.</h3>
             <p>
-              These examples use the modules already in the workspace. They are not a claim that ABOS covers every
-              industry, every country, or a live network of businesses.
+              These examples use the modules already in the workspace.
             </p>
           </div>
           <ul>

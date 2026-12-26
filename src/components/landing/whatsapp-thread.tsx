@@ -159,9 +159,6 @@ export function WhatsappThread() {
       <div className="wa-channel-intro mb-5 flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-xs font-medium uppercase tracking-widest text-signal">WhatsApp is a channel</p>
-          <p className="mt-1 max-w-xl text-sm text-harmattan-muted">
-            Scripted customer messages only. Catalog lines, prices and delivery notes inside the chat are sample copy, not live stock or a promise.
-          </p>
         </div>
         <button
           type="button"
@@ -285,7 +282,7 @@ export function WhatsappThread() {
               <div className="border-t border-white/5 bg-wa-header px-3 py-2.5">
                 <p className="wa-demo-caption flex items-center justify-center gap-2 rounded-full bg-[#2a3942] px-3 py-2 text-center text-[11px] text-quiet">
                   <span className="size-1.5 shrink-0 rounded-full bg-signal/70" aria-hidden="true" />
-                  Illustrative demo · Not a live chat
+                  Sample data
                 </p>
               </div>
             </div>

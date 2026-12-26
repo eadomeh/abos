@@ -1,6 +1,6 @@
 const LINKS = [
   ["platform", "Product"],
-  ["journey", "Journey"],
+  ["showcase", "Film"],
   ["system", "How it works"],
   ["context", "Context"],
   ["faq", "Questions"],
@@ -19,7 +19,6 @@ export function SiteFooter() {
             </a>
           ))}
         </nav>
-        <p>Privacy policy, terms and a public contact address are not published on this page.</p>
       </div>
     </footer>
   );

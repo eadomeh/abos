@@ -263,27 +263,11 @@ export function ProductFilmSection() {
       <div className="mkt-film-inner">
         <p className="mkt-eyebrow">Product film</p>
         <h2 id="showcase-title">One request, still in one workspace.</h2>
-        <p className="mkt-film-lede">
-          An illustrative walk through the ABOS modules a business already uses. It is not a recording of a live workspace, and it does not send a message, create an order, or confirm a payment.
-        </p>
 
-        {reduced ? (
-          <ol className="mkt-film-chapters">
-            {SCENES.map((item) => (
-              <li key={item.id}>
-                <p className="mkt-kicker">{item.index} · {item.module}</p>
-                <h3>{item.title}</h3>
-                <p className="mkt-film-copy">{item.body}</p>
-                <p className="mkt-film-status"><span>Status</span>{item.status}</p>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <>
-            <div ref={stageRef} className="mkt-film-stage">
+        <div ref={stageRef} className="mkt-film-stage">
               <div className="mkt-film-bar">
                 <p>Ada’s Atelier</p>
-                <p>Illustrative demonstration</p>
+                <p>Sample data</p>
               </div>
               <div className="mkt-film-progress" aria-hidden="true">
                 <span data-film-progress="" />
@@ -308,7 +292,7 @@ export function ProductFilmSection() {
                     <article
                       key={item.id}
                       data-film-scene=""
-                      className={index === 0 ? "is-first" : undefined}
+                      className={!reduced && index === 0 ? "is-first" : reduced && index === sceneIndex ? "is-first" : undefined}
                       aria-hidden={index !== sceneIndex}
                     >
                       <SceneBody scene={item} />
@@ -319,6 +303,8 @@ export function ProductFilmSection() {
             </div>
 
             <div className="mkt-film-controls">
+              {reduced ? null : (
+                <>
               <button type="button" className="mkt-btn mkt-btn-primary" aria-pressed={playing} onClick={playing ? pause : play}>
                 {playing ? "Pause" : "Play"}
               </button>
@@ -335,6 +321,8 @@ export function ProductFilmSection() {
               >
                 Replay
               </button>
+                </>
+              )}
               <div className="mkt-film-jumps" role="group" aria-label="Film scenes">
                 {SCENES.map((item, index) => (
                   <button
@@ -350,8 +338,6 @@ export function ProductFilmSection() {
                 ))}
               </div>
             </div>
-          </>
-        )}
       </div>
     </section>
   );

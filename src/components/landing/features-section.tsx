@@ -45,7 +45,7 @@ export function FeaturesSection() {
               </ul>
             </div>
             <div className="mkt-preview" aria-hidden="true">
-              <p className="mkt-preview-label">Illustrative product preview</p>
+              <p className="mkt-preview-label">Sample data</p>
               <div className="mkt-preview-split">
                 <div>
                   <p className="mkt-preview-meta">Conversation</p>
@@ -60,7 +60,6 @@ export function FeaturesSection() {
                   <p className="mkt-preview-chip">Follow-up still open</p>
                 </div>
               </div>
-              <p className="mkt-preview-note">Sample layout. Not a live customer, identity match, or history.</p>
             </div>
           </article>
 
@@ -82,14 +81,13 @@ export function FeaturesSection() {
               </ul>
             </div>
             <div className="mkt-preview" aria-hidden="true">
-              <p className="mkt-preview-label">Illustrative product preview</p>
+              <p className="mkt-preview-label">Sample data</p>
               <p className="mkt-preview-meta">Catalogue</p>
               <p className="mkt-preview-name">Sample product · Black variant</p>
               <p className="mkt-status">Availability check required</p>
               <p className="mkt-status">Draft order · Awaiting confirmation</p>
               <p className="mkt-status mkt-status-hold">Transfer claim pending verification</p>
               <p className="mkt-status mkt-status-hold">Human review required</p>
-              <p className="mkt-preview-note">No price, stock count, or settled payment is shown.</p>
             </div>
           </article>
 
@@ -111,13 +109,11 @@ export function FeaturesSection() {
               </ul>
             </div>
             <div className="mkt-preview" aria-hidden="true">
-              <p className="mkt-preview-label">Illustrative product preview</p>
+              <p className="mkt-preview-label">Sample data</p>
               <p className="mkt-preview-meta">AI Agent · sample prompt</p>
               <p className="mkt-preview-line">What needs attention today?</p>
-              <p className="mkt-preview-quiet">Illustrative reply. Not connected to your business.</p>
               <p className="mkt-status">Task · Review an open transfer claim</p>
               <p className="mkt-status">Task · Follow up an open lead</p>
-              <p className="mkt-preview-quiet">Reporting shows attention, not a measured result.</p>
             </div>
           </article>
         </div>
@@ -133,7 +129,7 @@ export function FeaturesSection() {
 
         <footer className="mkt-platform-close">
           <p>One business. One connected operating layer.</p>
-          <a href="#journey">See the connected business journey</a>
+          <a href="#showcase">Watch the product film</a>
         </footer>
       </div>
       <div className="mkt-platform-fade-out" aria-hidden="true" />

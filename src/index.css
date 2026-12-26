@@ -1431,8 +1431,8 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-bridge {
-  height: 88px;
-  background: linear-gradient(180deg, var(--mkt-paper) 0%, var(--mkt-night) 100%);
+  height: 0;
+  background: none;
 }
 
 .abos-marketing .mkt-console {
@@ -2012,15 +2012,8 @@ html.abos-gsap .hero-intro {
 
 .abos-marketing .mkt-platform-fade-in,
 .abos-marketing .mkt-platform-fade-out {
-  height: 72px;
-}
-
-.abos-marketing .mkt-platform-fade-in {
-  background: linear-gradient(180deg, #071310 0%, var(--mkt-paper) 100%);
-}
-
-.abos-marketing .mkt-platform-fade-out {
-  background: linear-gradient(180deg, var(--mkt-paper) 0%, #071310 100%);
+  height: 0;
+  background: none;
 }
 
 .abos-marketing .mkt-platform-inner {
@@ -2278,15 +2271,8 @@ html.abos-gsap .hero-intro {
 
 .abos-marketing .mkt-biz-fade-in,
 .abos-marketing .mkt-biz-fade-out {
-  height: 72px;
-}
-
-.abos-marketing .mkt-biz-fade-in {
-  background: linear-gradient(180deg, #04080a, var(--mkt-paper));
-}
-
-.abos-marketing .mkt-biz-fade-out {
-  background: linear-gradient(180deg, var(--mkt-paper), #04080a);
+  height: 0;
+  background: none;
 }
 
 .abos-marketing .mkt-biz-inner {
@@ -2877,8 +2863,8 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-film-fade {
-  height: 64px;
-  background: linear-gradient(180deg, #04080a 0%, var(--mkt-paper) 100%);
+  height: 0;
+  background: none;
 }
 
 .abos-marketing .mkt-film-inner {

@@ -1,9 +1,7 @@
 import { useEffect, type CSSProperties } from "react";
 import { AskAbos } from "@/components/landing/ask-abos";
 import { AuthUiProvider } from "@/components/landing/auth-modal";
-import { BusinessJourneySection } from "@/components/landing/business-journey-section";
 import { ProductFilmSection } from "@/components/landing/product-film-section";
-import { ConversationsSection } from "@/components/landing/conversations-section";
 import { CtaSection } from "@/components/landing/cta-section";
 import { FeaturesSection } from "@/components/landing/features-section";
 import { HeroSection } from "@/components/landing/hero-section";
@@ -13,7 +11,6 @@ import { SiteNav } from "@/components/landing/site-nav";
 import { ThinkSection } from "@/components/landing/think-section";
 import { FaqSection } from "@/components/landing/faq-section";
 import { TrustSection } from "@/components/landing/trust-section";
-import { VisionSection } from "@/components/landing/vision-section";
 import { WhatsappSection } from "@/components/landing/whatsapp-section";
 import { useScrollDepth, useScrollReveal } from "@/lib/hooks";
 import { useLandingStage } from "@/lib/landing-stage";
@@ -54,15 +51,12 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
           <main id="main">
             <HeroSection />
             <ProductFilmSection />
-            <BusinessJourneySection />
             <WhatsappSection />
             <FeaturesSection />
             <BusinessContextSection />
-            <ConversationsSection />
             <ThinkSection />
             <TrustSection />
             <FaqSection />
-            <VisionSection />
             <CtaSection />
           </main>
 
