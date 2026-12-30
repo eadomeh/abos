@@ -8,39 +8,23 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary:
-          "bg-signal text-primary-foreground hover:bg-accent focus-visible:outline-none",
-        ghost:
-          "bg-transparent text-harmattan-muted hover:text-harmattan",
-        panel:
-          "bg-charcoal text-harmattan shadow-[0_0_0_1px_rgba(246,243,236,0.1)] hover:shadow-[0_0_0_1px_rgba(246,243,236,0.2)]",
+        primary: "bg-[#4f46e5] text-white hover:bg-[#4338ca] focus-visible:outline-none",
+        ghost: "bg-transparent text-[#5b6478] hover:text-[#172033]",
+        panel: "bg-white text-[#172033] shadow-[0_0_0_1px_rgba(23,32,51,0.1)] hover:shadow-[0_0_0_1px_rgba(79,70,229,0.25)]",
       },
       size: {
         md: "h-11 rounded-md px-5 text-sm",
         lg: "h-12 rounded-md px-6 text-base",
       },
     },
-    defaultVariants: {
-      variant: "primary",
-      size: "md",
-    },
+    defaultVariants: { variant: "primary", size: "md" },
   },
 );
 
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> &
-  VariantProps<typeof buttonVariants> & {
-    asChild?: boolean;
-  };
+  VariantProps<typeof buttonVariants> & { asChild?: boolean };
 
-export function Button({
-  className,
-  variant,
-  size,
-  asChild = false,
-  ...props
-}: ButtonProps) {
+export function Button({ className, variant, size, asChild = false, ...props }: ButtonProps) {
   const Comp = asChild ? Slot : "button";
-  return (
-    <Comp className={cn(buttonVariants({ variant, size }), className)} {...props} />
-  );
+  return <Comp className={cn(buttonVariants({ variant, size }), className)} {...props} />;
 }

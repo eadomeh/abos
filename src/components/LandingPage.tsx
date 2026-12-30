@@ -1,17 +1,16 @@
-import type { CSSProperties } from "react";
 import { AskAbos } from "@/components/landing/ask-abos";
 import { AuthUiProvider } from "@/components/landing/auth-modal";
 import { ConversationsSection } from "@/components/landing/conversations-section";
 import { FeaturesSection } from "@/components/landing/features-section";
 import { HeroSection } from "@/components/landing/hero-section";
 import { LiveRail } from "@/components/landing/live-rail";
+import { LaptopFlow } from "@/components/landing/laptop-flow";
 import { NetworkSection } from "@/components/landing/network-section";
-import { ProblemSection } from "@/components/landing/problem-section";
+import { OperatingStory } from "@/components/landing/operating-story";
 import { SiteFooter } from "@/components/landing/site-footer";
 import { SiteNav } from "@/components/landing/site-nav";
-import { useScrollDepth, useScrollReveal } from "@/lib/hooks";
-import { ThinkSection } from "@/components/landing/think-section";
 import { VisionSection } from "@/components/landing/vision-section";
+import { useScrollDepth, useScrollReveal } from "@/lib/hooks";
 
 interface LandingPageProps {
   onGetStarted?: () => void;
@@ -22,31 +21,22 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
   useScrollReveal();
   useScrollDepth();
 
-  const vars = {
-    "--color-onyx": "#04080a",
-  } as CSSProperties;
-
   return (
     <AuthUiProvider>
-      <div
-        className="relative min-h-screen overflow-x-clip bg-onyx text-harmattan"
-        style={vars}
-      >
-        <div className="ambient-layer" aria-hidden="true" />
+      <div className="abos-experience relative min-h-screen overflow-x-clip bg-[#f8f7ff] text-[#172033]">
+        <div className="landing-ambient pointer-events-none fixed inset-0" aria-hidden="true" />
         <div className="relative z-10">
           <SiteNav onLogin={onLogin} />
-
           <main>
             <HeroSection />
             <LiveRail />
+            <LaptopFlow />
+            <OperatingStory />
             <FeaturesSection />
-            <NetworkSection />
             <ConversationsSection />
-            <ThinkSection />
-            <ProblemSection />
+            <NetworkSection />
             <VisionSection />
           </main>
-
           <SiteFooter />
           <AskAbos />
         </div>
