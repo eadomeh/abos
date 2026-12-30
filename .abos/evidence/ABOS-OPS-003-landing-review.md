@@ -24,6 +24,8 @@
 - `npm run build` — PASS (`vite build`).
 - Server-render smoke test — PASS for `LaptopFlow`, `OperatingStory`, `WhatsappThread`, `NetworkSection`, and `FeaturesSection`.
 - Vite development server — HTTP 200 on port 5173; bound to `0.0.0.0`.
+- Vercel PR #7 deployment — SUCCESS. Preview: `https://abos-git-arena-1e83a5db-abos-eadomeh.vercel.app`.
+- Direct preview fetch currently redirects to Vercel login because the deployment is protected; Vercel authentication/access is required for that URL.
 - `git diff --check` — PASS.
 - Full `npm run lint` remains blocked by pre-existing errors in untouched `supabase/functions/` files (`abos-ai-agent`, `abos-ai-eval`, `abos-ai-probe`, and `whatsapp-send`). Those files were not changed in this task.
 

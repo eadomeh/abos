@@ -56,6 +56,12 @@ npm run lint
 npm run build
 ```
 
+## Review preview
+
+- Pull request: #7 (`https://github.com/eadomeh/abos/pull/7`), open and unmerged.
+- Vercel preview: `https://abos-git-arena-1e83a5db-abos-eadomeh.vercel.app`.
+- Vercel reports the deployment as ready; direct access currently requires Vercel login because the deployment is protected.
+
 ## Rollback
 
 Revert the landing-related diff on `arena/1e83a5db-abos` or restore the base commit `1139d93dc9cf374166659db1e920047461f2de0e`. No production or database rollback is needed because neither is changed.
