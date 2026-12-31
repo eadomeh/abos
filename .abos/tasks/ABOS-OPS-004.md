@@ -1,6 +1,6 @@
 # ABOS-OPS-004 — Cinematic ABOS Landing Revision
 
-**Status:** IN PROGRESS — REVIEW BRANCH ONLY
+**Status:** IN REVIEW — REVIEW BRANCH ONLY; MERGE REQUIRES EXPLICIT USER APPROVAL
 
 ## Goal
 
@@ -39,13 +39,20 @@ Revise the public ABOS landing page using the user's attached references: restor
 
 ## Acceptance criteria
 
-- [ ] Reference headline replaces the previous hero headline.
-- [ ] Combined ABOS mark is used in public branding and favicon.
-- [ ] Dark/colorful and light sections create a balanced Shorthand-inspired composition.
-- [ ] Laptop product film shows WhatsApp, ABOS context, and business action with arrows.
-- [ ] WhatsApp demo remains interactive and clearly illustrative.
-- [ ] Typecheck, source lint, build, render smoke tests, and diff review pass.
-- [ ] Explicit user approval is required before merging to `main`.
+- [x] Reference headline replaces the previous hero headline.
+- [x] Combined ABOS mark is used in public branding and favicon.
+- [x] Dark/colorful and light sections create a balanced Shorthand-inspired composition.
+- [x] Laptop product film shows WhatsApp, customer context, and business action with arrows.
+- [x] WhatsApp demo remains interactive and clearly illustrative.
+- [x] Typecheck, source lint, build, render smoke tests, and diff review pass.
+- [x] Explicit user approval is required before merging to `main`; approval has not been given.
+
+## Review notes
+
+- Implementation commit: `fce5679e6c8d13e0a0b1db29ee23f049ed2c5c96`.
+- Evidence: `.abos/evidence/2026-12-29-ABOS-OPS-004-cinematic-landing.md`.
+- Visual browser review remains pending because no browser executable is available. The protected Vercel preview is not claimed as publicly accessible.
+- The product film and WhatsApp demo are illustrative; neither is a live customer conversation or a source of real business metrics.
 
 ## Validation commands
 
