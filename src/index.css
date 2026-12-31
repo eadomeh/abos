@@ -1030,3 +1030,295 @@ body::before {
   from { opacity: 0.35; }
   to { opacity: 1; }
 }
+
+/* === ABOS COLORFUL LANDING EXPERIENCE === */
+.abos-experience {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse 70% 45% at 8% 0%, rgb(221 214 254 / 0.42), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 96% 12%, rgb(207 250 254 / 0.48), transparent 72%),
+    #f8f7ff;
+}
+
+body:has(.abos-experience) {
+  background-color: #f8f7ff;
+  color: #172033;
+}
+
+.abos-experience h1,
+.abos-experience h2,
+.abos-experience h3 {
+  word-spacing: normal;
+}
+
+.landing-ambient {
+  z-index: 0;
+  opacity: 0.7;
+  background-image:
+    radial-gradient(circle at 12% 22%, rgb(139 92 246 / 0.08), transparent 24%),
+    radial-gradient(circle at 88% 64%, rgb(6 182 212 / 0.07), transparent 25%);
+}
+
+.hero-grid,
+.story-grid,
+.network-grid,
+.wa-light-grid,
+.vision-grid {
+  background-image:
+    linear-gradient(rgb(79 70 229 / 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(79 70 229 / 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+
+.hero-aurora {
+  background:
+    radial-gradient(circle at 35% 30%, rgb(196 181 253 / 0.85), transparent 38%),
+    radial-gradient(circle at 70% 65%, rgb(165 243 252 / 0.8), transparent 42%),
+    radial-gradient(circle at 50% 50%, rgb(251 191 36 / 0.18), transparent 35%);
+  filter: blur(28px);
+  animation: hero-aurora-breathe 8s ease-in-out infinite;
+}
+
+.hero-orbit {
+  animation: hero-orbit-turn 24s linear infinite;
+}
+
+.hero-orbit-two {
+  animation-direction: reverse;
+  animation-duration: 18s;
+}
+
+.hero-orbit-three {
+  animation-duration: 30s;
+}
+
+.hero-core {
+  animation: hero-core-float 6s ease-in-out infinite;
+}
+
+.float-card-one {
+  animation: hero-card-float 6.5s ease-in-out infinite;
+}
+
+.float-card-two {
+  animation: hero-card-float 7.5s 1.2s ease-in-out infinite reverse;
+}
+
+@keyframes hero-aurora-breathe {
+  0%, 100% { transform: scale(0.96) rotate(0deg); opacity: 0.8; }
+  50% { transform: scale(1.06) rotate(8deg); opacity: 1; }
+}
+
+@keyframes hero-orbit-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes hero-core-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes hero-card-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+  50% { transform: translate3d(0, -12px, 0) rotate(1deg); }
+}
+
+.story-section {
+  --story-progress: 0;
+}
+
+.story-canvas,
+.network-map {
+  isolation: isolate;
+}
+
+.story-path-line {
+  animation: story-flow-dash 2.4s linear infinite;
+}
+
+@keyframes story-flow-dash {
+  to { stroke-dashoffset: -36; }
+}
+
+.network-arc {
+  animation: network-flow-dash 5s linear infinite;
+}
+
+@keyframes network-flow-dash {
+  to { stroke-dashoffset: -42; }
+}
+
+.network-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: network-pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes network-pulse {
+  0%, 100% { opacity: 0.45; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.35); }
+}
+
+.laptop-stage {
+  perspective: 1400px;
+}
+
+.laptop-lid {
+  transform: rotateX(2deg);
+  transform-origin: center bottom;
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.laptop-stage:hover .laptop-lid {
+  transform: rotateX(0deg) translateY(-4px);
+}
+
+.flow-arrow {
+  position: relative;
+  min-width: 2.5rem;
+  color: #a5b4fc;
+}
+
+.flow-arrow-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #c4b5fd;
+}
+
+.flow-arrow svg {
+  position: relative;
+  background: #f8f7ff;
+}
+
+.flow-arrow.is-active {
+  color: #6d28d9;
+}
+
+.flow-arrow.is-active .flow-arrow-line {
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  animation: flow-line-glow 1.8s ease-in-out infinite;
+}
+
+.flow-arrow.is-active svg {
+  animation: flow-arrow-nudge 1.8s ease-in-out infinite;
+}
+
+@keyframes flow-line-glow {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+@keyframes flow-arrow-nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(4px); }
+}
+
+.abos-wa-light-island {
+  display: block;
+  width: 74px;
+  height: 10px;
+  border-radius: 999px;
+  background: #172033;
+}
+
+.abos-wa-light-wallpaper {
+  background-color: #f4f7fb;
+  background-image: radial-gradient(rgb(79 70 229 / 0.07) 0.65px, transparent 0.75px);
+  background-size: 18px 18px;
+  scrollbar-width: thin;
+  scrollbar-color: #c4b5fd transparent;
+}
+
+.wa-light-glow {
+  background:
+    radial-gradient(circle at 12% 8%, rgb(196 181 253 / 0.5), transparent 30%),
+    radial-gradient(circle at 90% 92%, rgb(165 243 252 / 0.55), transparent 28%);
+}
+
+.wa-light-grid {
+  opacity: 0.45;
+  mask-image: radial-gradient(ellipse at center, black, transparent 78%);
+}
+
+.vision-grid {
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.16) 1px, transparent 1px);
+  mask-image: linear-gradient(90deg, black, transparent 85%);
+}
+
+.ask-fab {
+  background-image: linear-gradient(145deg, #8b5cf6 0%, #4f46e5 48%, #0891b2 100%);
+  box-shadow: 0 16px 36px -12px rgb(79 70 229 / 0.65), 0 0 0 1px rgb(255 255 255 / 0.35);
+}
+
+.ask-fab-ring {
+  border-color: #8b5cf6;
+}
+
+@media (max-width: 1023px) {
+  .story-section {
+    height: auto;
+  }
+
+  .story-sticky {
+    position: relative;
+  }
+
+  .laptop-lid {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .abos-experience *,
+  .abos-experience *::before,
+  .abos-experience *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-aurora,
+  .hero-orbit,
+  .hero-core,
+  .float-card-one,
+  .float-card-two,
+  .story-path-line,
+  .network-arc,
+  .network-pulse,
+  .flow-arrow-line,
+  .flow-arrow svg {
+    animation: none !important;
+  }
+
+  .laptop-lid,
+  .laptop-stage:hover .laptop-lid {
+    transform: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .hero-visual {
+    max-width: 22rem;
+  }
+
+  .float-card-one {
+    left: -0.25rem;
+    top: 10%;
+    width: 12.5rem;
+    padding: 0.75rem;
+  }
+
+  .float-card-two {
+    right: -0.25rem;
+    bottom: 8%;
+    width: 13.5rem;
+    padding: 0.75rem;
+  }
+}

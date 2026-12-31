@@ -7,12 +7,9 @@ export const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputE
       <input
         ref={ref}
         className={cn(
-          "h-12 w-full rounded-md bg-onyx px-4 font-sans text-base text-harmattan",
-          "shadow-[0_0_0_1px_rgba(246,243,236,0.12)]",
-          "placeholder:text-quiet",
-          "transition-[box-shadow] duration-150 ease-out",
-          "hover:shadow-[0_0_0_1px_rgba(246,243,236,0.2)]",
-          "focus-visible:outline-none focus-visible:shadow-[0_0_0_2px_var(--color-signal)]",
+          "h-12 w-full rounded-xl border border-[#172033]/10 bg-[#f8f7ff] px-4 font-sans text-base text-[#172033]",
+          "placeholder:text-[#94a3b8] transition-[border-color,box-shadow] duration-150 ease-out",
+          "hover:border-[#8b5cf6]/30 focus-visible:border-[#8b5cf6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8b5cf6]/20",
           className,
         )}
         {...props}

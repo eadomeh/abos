@@ -1,44 +1,25 @@
-import { MAP_CITIES } from "@/components/landing/map-data";
-import { usePrefersReducedMotion } from "@/lib/hooks";
+import { ArrowUpRight, MessageCircle, PackageCheck, Sparkles, Workflow } from "lucide-react";
 
-const EVENTS = MAP_CITIES.map((c) => ({
-  id: c.id,
-  avatar: c.avatar,
-  person: c.person,
-  place: c.name,
-  line: c.snippet,
-}));
+const ITEMS = [
+  { label: "Conversations", icon: MessageCircle, color: "text-emerald-300 bg-emerald-300/10" },
+  { label: "Customer context", icon: Sparkles, color: "text-violet-300 bg-violet-300/10" },
+  { label: "Orders & tasks", icon: PackageCheck, color: "text-cyan-300 bg-cyan-300/10" },
+  { label: "Intelligent automation", icon: Workflow, color: "text-amber-300 bg-amber-300/10" },
+] as const;
 
 export function LiveRail() {
-  const reduced = usePrefersReducedMotion();
-  const row = [...EVENTS, ...EVENTS];
-
   return (
-    <div className="relative max-w-[100vw] overflow-hidden border-y border-white/[0.06] bg-onyx">
-      <p className="sr-only">Illustrative catalog-style replies across African cities.</p>
-      <div className="live-rail overflow-hidden py-3">
-        <div
-          className={reduced ? "flex w-max gap-8 px-6" : "live-marquee flex w-max gap-8 px-6"}
-          aria-hidden="true"
-        >
-          {row.map((ev, i) => (
-            <div key={`${ev.id}-${i}`} className="flex items-center gap-3">
-              <img
-                src={ev.avatar}
-                alt=""
-                width={28}
-                height={28}
-                className="size-7 rounded-full object-cover shadow-[0_0_0_1px_rgba(246,243,236,0.12)]"
-              />
-              <p className="whitespace-nowrap text-sm text-harmattan-muted">
-                <span className="font-medium text-harmattan">{ev.person}</span>
-                <span className="text-quiet"> · {ev.place} · </span>
-                {ev.line}
-              </p>
-              <span className="size-1.5 shrink-0 rounded-full bg-signal" />
-            </div>
-          ))}
-        </div>
+    <div className="live-rail relative overflow-hidden border-y border-white/10 bg-[#0b111c] py-4" aria-label="ABOS operating capabilities">
+      <div className="live-marquee flex w-max items-center gap-8 pr-8">
+        {[0, 1].map((group) => (
+          <div key={group} className="flex items-center gap-8" aria-hidden={group === 1 ? true : undefined}>
+            {ITEMS.map(({ label, icon: Icon, color }) => (
+              <div key={`${group}-${label}`} className="flex items-center gap-3 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
+                <span className={`grid size-8 place-items-center rounded-full ${color}`}><Icon className="size-4" /></span>{label}<ArrowUpRight className="size-3.5 text-slate-600" />
+              </div>
+            ))}
+          </div>
+        ))}
       </div>
     </div>
   );

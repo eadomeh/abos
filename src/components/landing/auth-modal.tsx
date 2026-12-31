@@ -212,14 +212,14 @@ function AuthModal({
       }}
     >
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-onyx/80" />
+        <Dialog.Overlay className="fixed inset-0 z-50 bg-[#172033]/60 backdrop-blur-sm" />
         <Dialog.Content
-          className="fixed left-1/2 top-1/2 z-50 w-[min(100%-2rem,26rem)] -translate-x-1/2 -translate-y-1/2 rounded-xl bg-charcoal p-6 shadow-[0_0_0_1px_rgba(246,243,236,0.1)] focus:outline-none"
+          className="fixed left-1/2 top-1/2 z-50 w-[min(100%-2rem,26rem)] -translate-x-1/2 -translate-y-1/2 rounded-[1.75rem] border border-white/70 bg-white p-6 shadow-[0_24px_80px_rgba(49,46,129,0.20)] focus:outline-none"
         >
-          <Dialog.Title className="font-display text-xl font-semibold tracking-tight text-harmattan">
+          <Dialog.Title className="font-display text-xl font-semibold tracking-tight text-[#172033]">
             {title}
           </Dialog.Title>
-          <Dialog.Description className="mt-2 text-sm leading-relaxed text-harmattan-muted">
+          <Dialog.Description className="mt-2 text-sm leading-relaxed text-[#6b7280]">
             {verificationSent
               ? `We sent a verification link to ${email}. Open it to verify your address, then return here and sign in.`
               : mode === "forgot"
@@ -228,7 +228,7 @@ function AuthModal({
           </Dialog.Description>
 
           <Dialog.Close
-            className="absolute right-3 top-3 grid size-11 place-items-center rounded-md text-quiet hover:text-harmattan"
+            className="absolute right-3 top-3 grid size-11 place-items-center rounded-md text-[#94a3b8] hover:text-[#172033]"
             aria-label="Close"
           >
             <X className="size-5" />
@@ -236,23 +236,23 @@ function AuthModal({
 
           {verificationSent ? (
             <div className="mt-6 space-y-4">
-              <div className="mx-auto grid size-14 place-items-center rounded-full bg-signal/10 text-signal">
+              <div className="mx-auto grid size-14 place-items-center rounded-full bg-[#dcfce7] text-[#15803d]">
                 <Mail className="size-7" />
               </div>
-              <p className="text-center text-sm leading-relaxed text-harmattan-muted">
+              <p className="text-center text-sm leading-relaxed text-[#6b7280]">
                 Check your inbox for the ABOS verification email. Tap its confirmation link before signing in.
               </p>
-              <p className="text-center text-xs text-quiet">
+              <p className="text-center text-xs text-[#94a3b8]">
                 No message yet? Check Spam or Promotions, or request another email below.
               </p>
-              {error ? <p className="text-sm text-amber">{error}</p> : null}
-              {notice ? <p className="text-sm text-signal">{notice}</p> : null}
+              {error ? <p className="text-sm text-[#b45309]">{error}</p> : null}
+              {notice ? <p className="text-sm text-[#15803d]">{notice}</p> : null}
               <Button type="button" className="w-full" disabled={busy} onClick={resendSignupConfirmation}>
                 {busy ? "Sending..." : "Resend confirmation email"}
               </Button>
               <button
                 type="button"
-                className="w-full py-2 text-sm text-harmattan-muted hover:text-harmattan"
+                className="w-full py-2 text-sm text-[#6b7280] hover:text-[#172033]"
                 onClick={() => {
                   setVerificationSent(false);
                   setPassword("");
@@ -282,10 +282,10 @@ function AuthModal({
           ) : null}
 
           {mode !== "forgot" ? (
-            <div className="my-5 flex items-center gap-3 text-xs text-quiet">
-              <span className="h-px flex-1 bg-harmattan/15" />
+            <div className="my-5 flex items-center gap-3 text-xs text-[#94a3b8]">
+              <span className="h-px flex-1 bg-[#172033]/10" />
               or email
-              <span className="h-px flex-1 bg-harmattan/15" />
+              <span className="h-px flex-1 bg-[#172033]/10" />
             </div>
           ) : (
             <div className="mt-6" />
@@ -293,7 +293,7 @@ function AuthModal({
 
           <form id={formId} onSubmit={onSubmit} className="flex flex-col gap-3">
             <div>
-              <label htmlFor={`${formId}-email`} className="mb-1.5 block text-sm text-harmattan-muted">
+              <label htmlFor={`${formId}-email`} className="mb-1.5 block text-sm text-[#6b7280]">
                 Email
               </label>
               <Input
@@ -312,7 +312,7 @@ function AuthModal({
             </div>
             {mode !== "forgot" ? (
               <div>
-                <label htmlFor={`${formId}-password`} className="mb-1.5 block text-sm text-harmattan-muted">
+                <label htmlFor={`${formId}-password`} className="mb-1.5 block text-sm text-[#6b7280]">
                   Password
                 </label>
                 <Input
@@ -335,7 +335,7 @@ function AuthModal({
             {mode === "signin" ? (
               <button
                 type="button"
-                className="self-start text-sm text-harmattan-muted hover:text-amber"
+                className="self-start text-sm text-[#6b7280] hover:text-[#b45309]"
                 onClick={() => {
                   setError("");
                   setNotice("");
@@ -346,12 +346,12 @@ function AuthModal({
               </button>
             ) : null}
 
-            {error ? <p className="text-sm text-amber">{error}</p> : null}
-            {notice ? <p className="text-sm text-signal">{notice}</p> : null}
+            {error ? <p className="text-sm text-[#b45309]">{error}</p> : null}
+            {notice ? <p className="text-sm text-[#15803d]">{notice}</p> : null}
             {mode === "signin" ? (
               <button
                 type="button"
-                className="self-start text-sm text-harmattan-muted hover:text-amber disabled:opacity-50"
+                className="self-start text-sm text-[#6b7280] hover:text-[#b45309] disabled:opacity-50"
                 disabled={busy || !email.trim()}
                 onClick={resendSignInConfirmation}
               >
@@ -365,11 +365,11 @@ function AuthModal({
           </form>
 
           {mode === "signin" ? (
-            <p className="mt-4 text-sm text-quiet">
+            <p className="mt-4 text-sm text-[#94a3b8]">
               No account?{" "}
               <button
                 type="button"
-                className={cn("text-harmattan hover:text-amber")}
+                className={cn("text-[#172033] hover:text-[#b45309]")}
                 onClick={() => {
                   resetForm();
                   onModeChange("signup");
@@ -380,11 +380,11 @@ function AuthModal({
             </p>
           ) : null}
           {mode === "signup" ? (
-            <p className="mt-4 text-sm text-quiet">
+            <p className="mt-4 text-sm text-[#94a3b8]">
               Already have an account?{" "}
               <button
                 type="button"
-                className="text-harmattan hover:text-amber"
+                className="text-[#172033] hover:text-[#b45309]"
                 onClick={() => {
                   resetForm();
                   onModeChange("signin");
@@ -395,10 +395,10 @@ function AuthModal({
             </p>
           ) : null}
           {mode === "forgot" ? (
-            <p className="mt-4 text-sm text-quiet">
+            <p className="mt-4 text-sm text-[#94a3b8]">
               <button
                 type="button"
-                className="text-harmattan hover:text-amber"
+                className="text-[#172033] hover:text-[#b45309]"
                 onClick={() => {
                   resetForm();
                   onModeChange("signin");

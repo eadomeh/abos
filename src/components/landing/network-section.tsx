@@ -1,108 +1,75 @@
-import { useEffect, useState } from "react";
-import { AfricaMap } from "@/components/landing/africa-map";
-import { AgentConsole } from "@/components/landing/agent-console";
-import { MAP_CITIES } from "@/components/landing/map-data";
-import { usePrefersReducedMotion } from "@/lib/hooks";
-import { cn } from "@/lib/utils";
+import { useState } from "react";
+import { ArrowUpRight, MapPin, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
+import { AFRICA_RING, MAP_ARCS, MAP_CITIES, MADAGASCAR_RING, arcPath, cityById, lonLatToPct, lonLatToSvg, ringToSvgPath } from "@/components/landing/map-data";
 
 export function NetworkSection() {
-  const reduced = usePrefersReducedMotion();
   const [active, setActive] = useState(0);
-  const [pinned, setPinned] = useState(false);
   const city = MAP_CITIES[active] ?? MAP_CITIES[0]!;
 
-  useEffect(() => {
-    if (reduced || pinned) return;
-    const id = window.setInterval(() => setActive((i) => (i + 1) % MAP_CITIES.length), 4200);
-    return () => window.clearInterval(id);
-  }, [reduced, pinned]);
-
-  function select(index: number) {
-    setActive(index);
-    setPinned(true);
-  }
-
   return (
-    <section id="network" className="scroll-mt-20 border-y border-white/[0.06] py-24 sm:py-32">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="max-w-3xl" data-scroll-reveal>
-          <p className="text-xs uppercase tracking-widest text-signal/80">The African operating network</p>
-          <h2 className="mt-4 font-display text-title font-semibold tracking-[-0.05em] sm:text-6xl">
-            One connected African network.
-            <span className="block text-quiet">The catalog is the source of truth.</span>
-          </h2>
-          <p className="mt-6 max-w-2xl text-base leading-7 text-harmattan-muted">
-            Explore illustrative conversations across African cities. Each example shows how customer
-            context, catalog answers and follow-up actions can share one operating layer.
-          </p>
+    <section id="network" className="relative overflow-hidden bg-[#f3f6f5] px-5 py-24 text-[#172033] sm:px-8 sm:py-32">
+      <div className="pointer-events-none absolute -right-40 top-20 size-[32rem] rounded-full bg-[#cffafe]/45 blur-3xl" aria-hidden="true" />
+      <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        <div data-scroll-reveal>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0891b2]">The connected network</p>
+          <h2 className="mt-4 max-w-xl font-display text-title font-semibold tracking-[-0.045em] text-[#172033]">Built around the way<br /><span className="bg-gradient-to-r from-[#6d28d9] to-[#0891b2] bg-clip-text text-transparent">business actually happens.</span></h2>
+          <p className="mt-5 max-w-lg text-lede text-[#6b7280]">From a product enquiry to a wholesale request or a service lead, business work should not disappear between conversations, records and follow-ups. ABOS brings those responsibilities into one connected operating environment.</p>
+          <div className="mt-8 space-y-4">
+            {[
+              { icon: MessageCircle, title: "Conversations stay connected", text: "The message and the customer context travel together." },
+              { icon: Sparkles, title: "Intelligence has a foundation", text: "Available business context shapes a more useful next step." },
+              { icon: ShieldCheck, title: "The operation stays in view", text: "Orders, holds and follow-ups remain part of the same story." },
+            ].map(({ icon: Icon, title, text }) => (
+              <div key={title} className="flex items-start gap-3 rounded-2xl border border-[#172033]/10 bg-white/70 p-4">
+                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#ede9fe] text-[#6d28d9]"><Icon className="size-4" /></span>
+                <div><p className="text-sm font-semibold text-[#172033]">{title}</p><p className="mt-1 text-xs leading-5 text-[#6b7280]">{text}</p></div>
+              </div>
+            ))}
+          </div>
         </div>
 
-        <div className="mt-14 grid items-start gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]" data-scroll-reveal>
-          <AfricaMap reduced={reduced} activeIndex={active} pinned={pinned} onSelect={select} />
-
-          <div className="space-y-4">
-            <div className="rounded-[1.6rem] border border-white/10 bg-charcoal p-5 sm:p-6" data-scroll-reveal-item="01">
-              <p className="text-xs uppercase tracking-widest text-quiet">City spotlight</p>
-              <p className="mt-2 font-display text-2xl font-semibold text-harmattan">
-                {city.name}
-                <span className="text-quiet"> · {city.country}</span>
-              </p>
-              <div className="mt-3 flex items-center gap-3">
-                <img
-                  src={city.avatar}
-                  alt=""
-                  width={40}
-                  height={40}
-                  className="size-10 rounded-full object-cover ring-1 ring-white/10"
-                />
-                <div>
-                  <p className="text-sm text-signal">{city.person} · sample reply</p>
-                  <p className="text-sm leading-6 text-harmattan-muted">{city.snippet}</p>
-                </div>
-              </div>
+        <div className="relative mx-auto w-full max-w-[34rem]" data-scroll-reveal>
+          <div className="network-map relative overflow-hidden rounded-[2rem] border border-white/80 bg-gradient-to-br from-[#ede9fe] via-white to-[#cffafe] p-5 shadow-[0_30px_80px_rgba(79,70,229,0.14)] sm:p-7">
+            <div className="network-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+            <div className="relative z-10 flex items-center justify-between gap-3">
+              <span className="flex items-center gap-2 rounded-full bg-white/80 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#6d28d9] shadow-sm"><MapPin className="size-3.5" /> Connected cities</span>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#6b7280]">Illustrative network</span>
             </div>
 
-            <div className="hidden space-y-2 md:block">
-              {city.threads.slice(1).map((thread, index) => (
-                <div
-                  key={`${city.id}-${thread.person}`}
-                  className="flex items-start gap-3 rounded-2xl border border-white/8 bg-white/[0.03] p-3" data-scroll-reveal-item={String(index + 2).padStart(2, "0")}
-                >
-                  <img
-                    src={thread.avatar}
-                    alt=""
-                    width={32}
-                    height={32}
-                    className="size-8 rounded-full object-cover"
-                  />
-                  <div className="min-w-0">
-                    <p className="text-sm font-medium text-harmattan">{thread.person}</p>
-                    <p className="text-xs leading-5 text-harmattan-muted">{thread.snippet}</p>
-                  </div>
-                </div>
-              ))}
+            <div className="relative z-10 mx-auto mt-3 aspect-[200/240] w-full max-w-[25rem]">
+              <svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid meet" className="absolute inset-0 h-full w-full" aria-label="Illustrative connected cities across Africa">
+                <defs>
+                  <radialGradient id="network-map-fill" cx="42%" cy="38%" r="70%"><stop offset="0%" stopColor="#ddd6fe" /><stop offset="55%" stopColor="#f5f3ff" /><stop offset="100%" stopColor="#cffafe" /></radialGradient>
+                  <linearGradient id="network-map-stroke" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stopColor="#8b5cf6" /><stop offset="100%" stopColor="#06b6d4" /></linearGradient>
+                  <filter id="network-map-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.4" result="blur" /><feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+                </defs>
+                <path d={ringToSvgPath(AFRICA_RING)} fill="url(#network-map-fill)" stroke="url(#network-map-stroke)" strokeWidth="1.5" />
+                <path d={ringToSvgPath(MADAGASCAR_RING)} fill="url(#network-map-fill)" stroke="url(#network-map-stroke)" strokeWidth="1" />
+                {MAP_ARCS.map(([fromId, toId], index) => {
+                  const from = cityById(fromId);
+                  const to = cityById(toId);
+                  if (!from || !to) return null;
+                  const live = fromId === city.id || toId === city.id;
+                  return <path key={`${fromId}-${toId}`} d={arcPath(from, to)} fill="none" stroke={live ? "#6d28d9" : "#8b5cf6"} strokeOpacity={live ? 0.85 : 0.35} strokeWidth={live ? 1.2 : 0.65} strokeDasharray="2.5 2.8" className="network-arc" style={{ animationDelay: `${index * 0.18}s` }} />;
+                })}
+                {MAP_CITIES.map((item, index) => {
+                  const { x, y } = lonLatToSvg(item.lon, item.lat);
+                  const selected = index === active;
+                  return <g key={item.id} transform={`translate(${x} ${y})`}><circle r={selected ? 8 : 4} fill={selected ? "#fbbf24" : "#8b5cf6"} fillOpacity={selected ? 0.22 : 0.12} className="network-pulse" style={{ animationDelay: `${item.delay}s` }} /><circle r={selected ? 3.8 : 2.2} fill={selected ? "#f59e0b" : "#6d28d9"} filter={selected ? "url(#network-map-glow)" : undefined} /></g>;
+                })}
+              </svg>
+              {MAP_CITIES.map((item, index) => {
+                const position = lonLatToPct(item.lon, item.lat);
+                return <button key={item.id} type="button" onClick={() => setActive(index)} aria-label={`Show ${item.name}, ${item.country}`} aria-pressed={index === active} className="absolute z-20 size-11 -translate-x-1/2 -translate-y-1/2 rounded-full" style={{ left: `${position.x}%`, top: `${position.y}%` }} />;
+              })}
             </div>
 
-            <AgentConsole />
-
-            <div className="flex flex-wrap gap-2">
-              {MAP_CITIES.map((c, i) => (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => select(i)}
-                  className={cn(
-                    "rounded-full border px-3 py-1.5 text-xs transition-[background-color,border-color,color] duration-150",
-                    i === active
-                      ? "border-signal/40 bg-signal/10 text-signal"
-                      : "border-white/10 bg-white/[0.03] text-quiet hover:text-harmattan",
-                  )}
-                >
-                  {c.name}
-                </button>
-              ))}
+            <div className="relative z-10 mt-2 flex items-center gap-3 rounded-2xl border border-white/80 bg-white/90 p-3 shadow-sm">
+              <img src={city.avatar} alt="" className="size-11 rounded-full object-cover ring-2 ring-[#ede9fe]" />
+              <div className="min-w-0 flex-1"><div className="flex items-center gap-2"><p className="truncate text-sm font-semibold text-[#172033]">{city.person} · {city.name}</p><ArrowUpRight className="ml-auto size-3.5 text-[#6d28d9]" /></div><p className="mt-1 truncate text-xs text-[#6b7280]">{city.snippet}</p></div>
             </div>
           </div>
+          <div className="absolute -bottom-5 -left-4 rounded-2xl bg-[#172033] px-4 py-3 text-white shadow-xl sm:-left-8"><p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#a5f3fc]">Context connected</p><p className="mt-1 text-xs text-white/80">Select a city to explore</p></div>
         </div>
       </div>
     </section>
