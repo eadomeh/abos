@@ -117,7 +117,7 @@ export function WhatsappThread() {
           type="button"
           onClick={() => setPlaying((value) => !value)}
           className="inline-flex w-fit items-center gap-2 rounded-full border border-[#172033]/10 bg-white px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#5b6478] shadow-sm transition-colors hover:text-[#6d28d9]"
-          aria-pressed={!playing}
+          aria-pressed={playing}
         >
           {playing ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}
           {playing ? "Playing" : "Paused"}

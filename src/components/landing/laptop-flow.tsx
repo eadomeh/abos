@@ -229,7 +229,7 @@ export function LaptopFlow() {
             <div className="film-editor overflow-hidden rounded-[0.85rem] border border-white/[0.08] bg-[#080d16] sm:rounded-[1.15rem]">
               <div className="film-editor-toolbar flex h-11 items-center justify-between gap-3 border-b border-white/[0.07] bg-[#0d1422] px-3">
                 <div className="flex items-center gap-2"><span className="size-2 rounded-full bg-rose-400/80" /><span className="size-2 rounded-full bg-amber-300/80" /><span className="size-2 rounded-full bg-emerald-400/80" /><span className="ml-2 hidden text-[9px] font-medium text-slate-500 sm:inline">ABOS / Product film</span></div>
-                <div className="flex items-center gap-2 text-[9px] text-slate-500"><span className="hidden sm:inline">Workspace preview</span><span className={cn("rounded-full px-2 py-1 font-semibold uppercase tracking-wider", playing ? "bg-emerald-300/10 text-emerald-300" : "bg-white/[0.06] text-slate-400")}>{playing ? "Playing" : "Paused"}</span></div>
+                <div className="flex items-center gap-2 text-[9px] text-slate-500"><span className="hidden sm:inline">Workspace preview</span><span aria-live="polite" className={cn("rounded-full px-2 py-1 font-semibold uppercase tracking-wider", playing ? "bg-emerald-300/10 text-emerald-300" : "bg-white/[0.06] text-slate-400")}>{playing ? "Playing" : "Paused"}</span></div>
               </div>
 
               <div className="film-editor-body grid lg:grid-cols-[150px_minmax(0,1fr)] xl:grid-cols-[150px_minmax(0,1fr)_190px]">
@@ -261,7 +261,7 @@ export function LaptopFlow() {
 
               <div className="film-timeline border-t border-white/[0.07] bg-[#0d1422] px-3 py-3">
                 <div className="flex items-center gap-3">
-                  <button type="button" onClick={() => setPlaying((value) => !value)} className="grid size-8 shrink-0 place-items-center rounded-full bg-[#34d399] text-[#062018] shadow-[0_6px_16px_rgba(52,211,153,0.2)]" aria-label={playing ? "Pause product film" : "Play product film"}>{playing ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}</button>
+                  <button type="button" onClick={() => setPlaying((value) => !value)} className="grid size-8 shrink-0 place-items-center rounded-full bg-[#34d399] text-[#062018] shadow-[0_6px_16px_rgba(52,211,153,0.2)]" aria-label={playing ? "Pause product film" : "Play product film"} aria-pressed={playing}>{playing ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}</button>
                   <div className="min-w-0 flex-1"><div className="mb-2 flex items-center justify-between gap-2 text-[8px] text-slate-600"><span>00:0{active + 1} / 00:04</span><span className="truncate">{(FLOW[active] ?? FLOW[0]).title}</span></div><div className="flex gap-1">{FLOW.map((step, index) => <button key={step.id} type="button" onClick={() => selectStage(index)} className="group relative h-2 flex-1 overflow-hidden rounded-full bg-white/[0.07]" aria-label={`Show ${step.label} scene`}><span className={cn("absolute inset-y-0 left-0 rounded-full transition-[width] duration-500", index < active ? "w-full bg-emerald-400/70" : index === active ? "w-full bg-gradient-to-r from-violet-400 to-cyan-300" : "w-0")} /></button>)}</div></div>
                   <span className="hidden text-[8px] uppercase tracking-wider text-slate-600 sm:inline">04 scenes</span>
                 </div>
