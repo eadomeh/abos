@@ -283,9 +283,9 @@ function AuthModal({
 
           {mode !== "forgot" ? (
             <div className="my-5 flex items-center gap-3 text-xs text-[#94a3b8]">
-              <span className="h-px flex-1 bg-harmattan/15" />
+              <span className="h-px flex-1 bg-[#172033]/10" />
               or email
-              <span className="h-px flex-1 bg-harmattan/15" />
+              <span className="h-px flex-1 bg-[#172033]/10" />
             </div>
           ) : (
             <div className="mt-6" />

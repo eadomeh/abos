@@ -87,13 +87,13 @@ export function OperatingStory() {
   const CurrentIcon = current.icon;
 
   return (
-    <section id="system" ref={sectionRef} className="story-section relative px-5 py-24 sm:px-8 lg:h-[320vh] lg:py-0">
+    <section id="system" ref={sectionRef} className="story-section relative bg-[#f3f6f5] px-5 py-24 text-[#172033] sm:px-8 lg:h-[320vh] lg:py-0">
       <div className="story-sticky mx-auto max-w-[1280px] lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:justify-center lg:py-12">
         <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-scroll-reveal>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#6d28d9]">The operating story</p>
             <h2 className="mt-3 max-w-2xl font-display text-title font-semibold tracking-[-0.04em] text-[#172033]">
-              Less juggling. More forward motion.
+              One conversation. Every moving part.
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-6 text-[#6b7280]">

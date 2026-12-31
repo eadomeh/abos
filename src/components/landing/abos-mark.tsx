@@ -6,7 +6,7 @@ type Props = {
   glow?: boolean;
 };
 
-/** Original ABOS ribbon-A mark with an orbital spark. */
+/** Combined green leaf-A and gradient ribbon mark with an orbital spark. */
 export function AbosMark({ className, title = "ABOS", glow = false }: Props) {
   return (
     <img

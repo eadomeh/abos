@@ -7,13 +7,13 @@ export function NetworkSection() {
   const city = MAP_CITIES[active] ?? MAP_CITIES[0]!;
 
   return (
-    <section id="network" className="relative overflow-hidden px-5 py-24 sm:px-8 sm:py-32">
+    <section id="network" className="relative overflow-hidden bg-[#f3f6f5] px-5 py-24 text-[#172033] sm:px-8 sm:py-32">
       <div className="pointer-events-none absolute -right-40 top-20 size-[32rem] rounded-full bg-[#cffafe]/45 blur-3xl" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div data-scroll-reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0891b2]">The connected network</p>
-          <h2 className="mt-4 max-w-xl font-display text-title font-semibold tracking-[-0.045em] text-[#172033]">One business.<br /><span className="bg-gradient-to-r from-[#6d28d9] to-[#0891b2] bg-clip-text text-transparent">Many moving parts.</span></h2>
-          <p className="mt-5 max-w-lg text-lede text-[#6b7280]">ABOS keeps the operating layer connected across conversations, customers and the work that follows.</p>
+          <h2 className="mt-4 max-w-xl font-display text-title font-semibold tracking-[-0.045em] text-[#172033]">Built around the way<br /><span className="bg-gradient-to-r from-[#6d28d9] to-[#0891b2] bg-clip-text text-transparent">business actually happens.</span></h2>
+          <p className="mt-5 max-w-lg text-lede text-[#6b7280]">From a product enquiry to a wholesale request or a service lead, business work should not disappear between conversations, records and follow-ups. ABOS brings those responsibilities into one connected operating environment.</p>
           <div className="mt-8 space-y-4">
             {[
               { icon: MessageCircle, title: "Conversations stay connected", text: "The message and the customer context travel together." },
@@ -69,7 +69,7 @@ export function NetworkSection() {
               <div className="min-w-0 flex-1"><div className="flex items-center gap-2"><p className="truncate text-sm font-semibold text-[#172033]">{city.person} · {city.name}</p><ArrowUpRight className="ml-auto size-3.5 text-[#6d28d9]" /></div><p className="mt-1 truncate text-xs text-[#6b7280]">{city.snippet}</p></div>
             </div>
           </div>
-          <div className="absolute -bottom-5 -left-4 rounded-2xl bg-[#172033] px-4 py-3 text-white shadow-xl sm:-left-8"><p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#a5f3fc]">Context in motion</p><p className="mt-1 text-xs text-white/80">Select a city to explore</p></div>
+          <div className="absolute -bottom-5 -left-4 rounded-2xl bg-[#172033] px-4 py-3 text-white shadow-xl sm:-left-8"><p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#a5f3fc]">Context connected</p><p className="mt-1 text-xs text-white/80">Select a city to explore</p></div>
         </div>
       </div>
     </section>

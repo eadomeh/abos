@@ -23,7 +23,7 @@ export default function LandingPage({ onLogin }: LandingPageProps) {
 
   return (
     <AuthUiProvider>
-      <div className="abos-experience relative min-h-screen overflow-x-clip bg-[#f8f7ff] text-[#172033]">
+      <div className="abos-experience relative min-h-screen overflow-x-clip bg-[#070b14] text-white">
         <div className="landing-ambient pointer-events-none fixed inset-0" aria-hidden="true" />
         <div className="relative z-10">
           <SiteNav onLogin={onLogin} />
