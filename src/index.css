@@ -1200,19 +1200,23 @@ html.abos-gsap .hero-intro {
 
 /* === ABOS MARKETING LP-001 — scoped to .abos-marketing === */
 .abos-marketing {
-  --mkt-paper: #f5f3ec;
-  --mkt-surface: #ffffff;
-  --mkt-ink: #101816;
-  --mkt-muted: #64736d;
-  --mkt-border: #e2e7e0;
-  --mkt-emerald: #087f5b;
-  --mkt-emerald-soft: #e6f4ed;
-  --mkt-night: #071310;
-  --mkt-night-surface: #0c211a;
-  --mkt-violet: #8b7ceb;
+  --mkt-paper: #171d1b;
+  --mkt-surface: #29332e;
+  --mkt-ink: #f3f5ef;
+  --mkt-muted: #aebab2;
+  --mkt-border: #3b4942;
+  --mkt-emerald: #0a9b70;
+  --mkt-emerald-soft: rgb(10 155 112 / 0.16);
+  --mkt-mint: #65d6a5;
+  --mkt-champagne: #d8ccb3;
+  --mkt-night: #202825;
+  --mkt-night-surface: #29332e;
+  --mkt-violet: #65d6a5;
   --mkt-max: 1180px;
   --mkt-gutter: 20px;
   --mkt-radius: 18px;
+  background: #171d1b;
+  color: var(--mkt-ink);
 }
 
 .abos-marketing .mkt-nav {
@@ -1220,7 +1224,7 @@ html.abos-gsap .hero-intro {
   top: 0;
   z-index: 50;
   border-bottom: 1px solid var(--mkt-border);
-  background: rgb(245 243 236 / 0.92);
+  background: rgb(23 29 27 / 0.94);
   backdrop-filter: blur(16px);
 }
 
@@ -1325,7 +1329,7 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-btn-primary:hover {
-  background: #06664a;
+  background: #087a58;
 }
 
 .abos-marketing .mkt-btn-secondary {
@@ -1370,9 +1374,7 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-hero {
-  background:
-    radial-gradient(ellipse 42% 50% at 88% 8%, var(--mkt-emerald-soft), transparent 70%),
-    var(--mkt-paper);
+  background: var(--mkt-paper);
   color: var(--mkt-ink);
 }
 
@@ -1612,25 +1614,11 @@ html.abos-gsap .hero-intro {
 
 @media (min-width: 1024px) {
   .abos-marketing .mkt-hero-grid {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
     gap: 40px;
     padding-top: 72px;
-    padding-bottom: 20px;
-  }
-
-  .abos-marketing .mkt-console-body {
-    grid-template-columns: 132px minmax(0, 1.1fr) minmax(0, 0.9fr);
-    min-height: 420px;
-  }
-
-  .abos-marketing .mkt-rail {
-    display: block;
-  }
-
-  .abos-marketing .mkt-context {
-    border-top: 0;
-    border-left: 1px solid var(--mkt-border);
+    padding-bottom: 36px;
   }
 }
 
@@ -2255,14 +2243,14 @@ html.abos-gsap .hero-intro {
 }
 
 .abos-marketing .mkt-biz {
-  --mkt-paper: #f5f3ec;
-  --mkt-surface: #ffffff;
-  --mkt-ink: #101816;
-  --mkt-muted: #64736d;
-  --mkt-line: #e2e7e0;
-  --mkt-emerald: #087f5b;
-  --mkt-emerald-soft: #e6f4ed;
-  --mkt-violet: #8b7ceb;
+  --mkt-paper: #202825;
+  --mkt-surface: #29332e;
+  --mkt-ink: #f3f5ef;
+  --mkt-muted: #aebab2;
+  --mkt-line: #3b4942;
+  --mkt-emerald: #0a9b70;
+  --mkt-emerald-soft: rgb(10 155 112 / 0.16);
+  --mkt-violet: #65d6a5;
   position: relative;
   color: var(--mkt-ink);
   background: var(--mkt-paper);
@@ -2518,8 +2506,8 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-system,
 .abos-marketing .mkt-vision {
   position: relative;
-  background: #f5f3ec;
-  color: #101816;
+  background: var(--mkt-night);
+  color: var(--mkt-ink);
 }
 
 .abos-marketing .mkt-desk-inner,
@@ -2534,7 +2522,7 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-system-eyebrow,
 .abos-marketing .mkt-vision-eyebrow {
   margin: 0;
-  color: #087f5b;
+  color: var(--mkt-emerald);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -2546,7 +2534,7 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-vision h2 {
   max-width: 18ch;
   margin: 12px 0 0;
-  color: #101816;
+  color: var(--mkt-ink);
   font-family: "Clash Display", sans-serif;
   font-size: clamp(36px, 5vw, 64px);
   font-weight: 560;
@@ -2559,7 +2547,7 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-vision-inner > p {
   max-width: 42rem;
   margin: 16px 0 0;
-  color: #64736d;
+  color: var(--mkt-muted);
   font-size: 16px;
   line-height: 1.6;
 }
@@ -2570,8 +2558,8 @@ html.abos-gsap .hero-intro {
   height: min(30.5rem, calc(100svh - 12rem));
   margin-top: 28px;
   overflow: hidden;
-  background: #071310;
-  border: 1px solid #e2e7e0;
+  background: var(--mkt-surface);
+  border: 1px solid var(--mkt-border);
   border-radius: 22px;
 }
 
@@ -2586,8 +2574,8 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-system-steps li {
   position: relative;
   padding: 18px;
-  background: #fff;
-  border: 1px solid #e2e7e0;
+  background: var(--mkt-surface);
+  border: 1px solid var(--mkt-border);
   border-radius: 18px;
 }
 
@@ -2607,7 +2595,7 @@ html.abos-gsap .hero-intro {
 
 .abos-marketing .mkt-system-steps p {
   margin: 8px 0 0;
-  color: #64736d;
+  color: var(--mkt-muted);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -2619,8 +2607,8 @@ html.abos-gsap .hero-intro {
   min-height: 40px;
   margin-top: 28px;
   padding: 0 16px;
-  color: #f5f3ec;
-  background: #087f5b;
+  color: #f3f5ef;
+  background: var(--mkt-emerald);
   border: 0;
   border-radius: 999px;
 }
@@ -2628,7 +2616,7 @@ html.abos-gsap .hero-intro {
 .abos-marketing .mkt-vision-next:focus-visible,
 .abos-marketing .mkt-desk button:focus-visible,
 .abos-marketing #get-started button:focus-visible {
-  outline: 2px solid #087f5b;
+  outline: 2px solid var(--mkt-emerald);
   outline-offset: 2px;
 }
 
@@ -3193,5 +3181,98 @@ html.abos-gsap .hero-intro {
 @media (min-width: 1024px) {
   .abos-marketing .mkt-film-screen {
     grid-template-columns: 168px minmax(0, 1fr);
+  }
+}
+
+.abos-marketing .mkt-reel {
+  padding-bottom: 48px;
+}
+
+.abos-marketing .mkt-reel-copy {
+  max-width: 40rem;
+  margin: 14px 0 0;
+  color: var(--mkt-muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.abos-marketing .mkt-reel-sample {
+  margin: 14px 0 0;
+  color: var(--mkt-champagne);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.abos-marketing .mkt-reel-frame {
+  position: relative;
+  width: 100%;
+  margin-top: 22px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--mkt-border);
+  border-radius: 18px;
+  background: var(--mkt-night);
+}
+
+.abos-marketing .mkt-reel-frame.is-mobile {
+  aspect-ratio: 4 / 5;
+}
+
+.abos-marketing .mkt-reel-video,
+.abos-marketing .mkt-reel-fallback {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--mkt-night);
+}
+
+.abos-marketing .mkt-reel-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.abos-marketing .mkt-reel-progress {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(243 245 239 / 0.28);
+}
+
+.abos-marketing .mkt-reel-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--mkt-mint);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.abos-marketing .mkt-reel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.abos-marketing .mkt-reel-state {
+  margin: 0;
+  color: var(--mkt-muted);
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .abos-marketing .mkt-reel-progress span {
+    transition: none;
   }
 }

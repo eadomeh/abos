@@ -1,5 +1,4 @@
 import { useAuthUi } from "@/components/landing/auth-modal";
-import { ProductCommandCentre } from "@/components/landing/product-command-centre";
 
 export function HeroSection() {
   const { openAuth } = useAuthUi();
@@ -27,7 +26,6 @@ export function HeroSection() {
             </button>
           </div>
         </div>
-        <ProductCommandCentre />
       </div>
       <div className="mkt-bridge" aria-hidden="true" />
     </section>
